@@ -1,11 +1,15 @@
 import { useState, useEffect } from "react";
-import { God, MythologyData } from "@/types/mythology";
+import { God, MythologyData, Category } from "@/types/mythology";
 import { TreeNode } from "./TreeNode";
 import { GodCard } from "./GodCard";
 import { Search, X } from "lucide-react";
-import { motion } from "framer-motion";
+import { motion, AnimatePresence } from "framer-motion";
 
-export function MythologyTree() {
+interface MythologyTreeProps {
+  category: Category;
+}
+
+export function MythologyTree({ category }: MythologyTreeProps) {
   const [data, setData] = useState<MythologyData | null>(null);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -15,7 +19,13 @@ export function MythologyTree() {
   const BASE = import.meta.env.BASE_URL;
 
   useEffect(() => {
-    fetch(`${BASE}yunan.json`)
+    if (!category?.file) return;
+    setLoading(true);
+    setError(null);
+    setSelectedGod(null);
+    setSearch("");
+
+    fetch(`${BASE}${category.file}`)
       .then((r) => {
         if (!r.ok) throw new Error("Veri yüklenemedi");
         return r.json() as Promise<MythologyData>;
@@ -28,11 +38,11 @@ export function MythologyTree() {
         setError(e.message);
         setLoading(false);
       });
-  }, [BASE]);
+  }, [BASE, category.file]);
 
   if (loading) {
     return (
-      <div className="loading-screen">
+      <div className="tree-loading">
         <div className="loading-spinner" />
         <p>Tanrılar yükleniyor...</p>
       </div>
@@ -41,7 +51,7 @@ export function MythologyTree() {
 
   if (error || !data) {
     return (
-      <div className="error-screen">
+      <div className="tree-error">
         <span>⚠️</span>
         <p>{error ?? "Bilinmeyen hata"}</p>
       </div>
@@ -49,7 +59,6 @@ export function MythologyTree() {
   }
 
   const allGods = data.gods;
-
   const childIds = new Set(allGods.flatMap((g) => g.childrenIds));
   const roots = allGods.filter((g) => !childIds.has(g.id));
 
@@ -63,14 +72,15 @@ export function MythologyTree() {
     : null;
 
   return (
-    <div className="app-layout">
-      <aside className="sidebar">
-        <div className="sidebar-header">
-          <div className="category-badge">
-            <span>⚡</span> Yunan Mitolojisi
+    <div className="tree-layout">
+      {/* Left: Tree panel */}
+      <div className="tree-panel">
+        <div className="tree-panel-header">
+          <div className="tree-category-badge" style={{ borderColor: category.color + "55", background: category.color + "18" }}>
+            <span>{category.icon}</span>
+            <span style={{ color: category.color }}>{category.label}</span>
           </div>
-          <p className="sidebar-description">{data.description}</p>
-
+          <p className="tree-panel-desc">{data.description}</p>
           <div className="search-box">
             <Search size={15} className="search-icon" />
             <input
@@ -89,49 +99,60 @@ export function MythologyTree() {
         </div>
 
         <div className="tree-container">
-          {filtered ? (
-            filtered.length === 0 ? (
-              <div className="no-results">Sonuç bulunamadı</div>
-            ) : (
-              filtered.map((g) => (
-                <motion.button
-                  key={g.id}
-                  className={`search-result-item ${selectedGod?.id === g.id ? "selected" : ""}`}
-                  style={{ "--node-color": g.color } as React.CSSProperties}
-                  onClick={() => setSelectedGod(g)}
-                  whileHover={{ x: 2 }}
-                  whileTap={{ scale: 0.98 }}
-                >
-                  <span className="node-symbol">{g.symbol}</span>
-                  <div>
-                    <span className="node-name">{g.name}</span>
-                    <span className="node-title"> — {g.title}</span>
-                  </div>
-                </motion.button>
-              ))
-            )
-          ) : (
-            roots.map((god) => (
-              <TreeNode
-                key={god.id}
-                god={god}
-                allGods={allGods}
-                selectedId={selectedGod?.id ?? null}
-                onSelect={setSelectedGod}
-                depth={0}
-              />
-            ))
-          )}
+          <AnimatePresence mode="wait">
+            <motion.div
+              key={category.id}
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -10 }}
+              transition={{ duration: 0.2 }}
+            >
+              {filtered ? (
+                filtered.length === 0 ? (
+                  <div className="no-results">Sonuç bulunamadı</div>
+                ) : (
+                  filtered.map((g) => (
+                    <motion.button
+                      key={g.id}
+                      className={`search-result-item ${selectedGod?.id === g.id ? "selected" : ""}`}
+                      style={{ "--node-color": g.color } as React.CSSProperties}
+                      onClick={() => setSelectedGod(g)}
+                      whileHover={{ x: 2 }}
+                      whileTap={{ scale: 0.98 }}
+                    >
+                      <span className="node-symbol">{g.symbol}</span>
+                      <div>
+                        <span className="node-name">{g.name}</span>
+                        <span className="node-title"> — {g.title}</span>
+                      </div>
+                    </motion.button>
+                  ))
+                )
+              ) : (
+                roots.map((god) => (
+                  <TreeNode
+                    key={god.id}
+                    god={god}
+                    allGods={allGods}
+                    selectedId={selectedGod?.id ?? null}
+                    onSelect={setSelectedGod}
+                    depth={0}
+                  />
+                ))
+              )}
+            </motion.div>
+          </AnimatePresence>
         </div>
 
-        <div className="sidebar-footer">
-          <span>{allGods.length} tanrı</span>
+        <div className="tree-panel-footer">
+          <span>{allGods.length} tanrı / figür</span>
         </div>
-      </aside>
+      </div>
 
-      <main className="main-panel">
+      {/* Right: Info card */}
+      <div className="card-panel">
         <GodCard god={selectedGod} onClose={() => setSelectedGod(null)} />
-      </main>
+      </div>
     </div>
   );
 }

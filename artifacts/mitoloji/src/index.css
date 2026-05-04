@@ -5,31 +5,28 @@
 /* ───────── Variables ───────── */
 :root {
   --bg: #0d0d1a;
-  --bg2: #12121f;
-  --bg3: #1a1a2e;
+  --bg2: #111120;
+  --bg3: #16162a;
   --surface: #1e1e35;
   --surface2: #252545;
   --border: rgba(255, 255, 255, 0.07);
-  --border-light: rgba(255, 255, 255, 0.12);
+  --border-light: rgba(255, 255, 255, 0.11);
   --text: #e8e6ff;
   --text-muted: #8883aa;
   --text-dim: #5a5878;
   --gold: #d4a855;
-  --gold-dim: #8b6d2a;
   --radius: 10px;
   --radius-lg: 16px;
-  --shadow: 0 4px 24px rgba(0, 0, 0, 0.5);
   --shadow-lg: 0 8px 40px rgba(0, 0, 0, 0.6);
 }
 
-/* ───────── Reset ───────── */
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
 body {
   font-family: 'Inter', sans-serif;
   background: var(--bg);
   color: var(--text);
-  min-height: 100vh;
+  height: 100vh;
   overflow: hidden;
 }
 
@@ -45,36 +42,30 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 
 /* ───────── Header ───────── */
 .app-header {
-  background: linear-gradient(135deg, #0a0a18 0%, #12122a 100%);
+  background: linear-gradient(135deg, #09091a 0%, #10102a 100%);
   border-bottom: 1px solid var(--border);
   flex-shrink: 0;
-  box-shadow: 0 1px 20px rgba(0,0,0,0.4);
 }
 
 .header-inner {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  padding: 0 24px;
-  height: 64px;
-  gap: 24px;
+  padding: 0 20px;
+  height: 56px;
 }
 
 .header-logo {
   display: flex;
   align-items: center;
-  gap: 12px;
-  flex-shrink: 0;
+  gap: 10px;
 }
 
-.header-icon {
-  font-size: 22px;
-  filter: drop-shadow(0 0 8px rgba(212, 168, 85, 0.6));
-}
+.header-icon { font-size: 20px; }
 
 .header-title {
   font-family: 'Cinzel', serif;
-  font-size: 18px;
+  font-size: 17px;
   font-weight: 700;
   color: var(--gold);
   letter-spacing: 0.04em;
@@ -82,61 +73,48 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 
 .header-subtitle {
-  font-size: 11px;
+  font-size: 10.5px;
   color: var(--text-muted);
   margin-top: 2px;
-  letter-spacing: 0.02em;
 }
 
-.header-nav {
+.header-meta {
   display: flex;
   align-items: center;
-  gap: 4px;
-}
-
-.nav-tab {
-  padding: 6px 14px;
-  border-radius: 8px;
-  font-size: 13px;
-  font-weight: 500;
+  gap: 8px;
+  font-size: 12px;
   color: var(--text-muted);
-  transition: all 0.2s;
-  position: relative;
-  white-space: nowrap;
-  display: flex;
-  align-items: center;
-  gap: 6px;
 }
 
-.nav-tab.active {
-  background: rgba(212, 168, 85, 0.15);
+.header-dot { opacity: 0.4; }
+
+.header-count {
+  background: rgba(255,255,255,0.05);
+  border: 1px solid var(--border-light);
+  border-radius: 20px;
+  padding: 3px 10px;
+}
+
+.header-badge {
+  background: rgba(212, 168, 85, 0.12);
+  border: 1px solid rgba(212, 168, 85, 0.25);
+  border-radius: 20px;
+  padding: 3px 10px;
   color: var(--gold);
-  border: 1px solid rgba(212, 168, 85, 0.3);
+  font-weight: 500;
 }
 
-.nav-tab.coming-soon {
-  opacity: 0.5;
-  pointer-events: none;
-}
-
-.soon-badge {
-  font-size: 9px;
-  padding: 2px 5px;
-  background: rgba(255,255,255,0.08);
-  border-radius: 4px;
-  font-weight: 400;
-}
-
-/* ───────── Layout ───────── */
-.app-layout {
-  display: grid;
-  grid-template-columns: 340px 1fr;
+/* ───────── App Body ───────── */
+.app-body {
+  display: flex;
   flex: 1;
   overflow: hidden;
 }
 
-/* ───────── Sidebar ───────── */
-.sidebar {
+/* ───────── Category Sidebar ───────── */
+.cat-sidebar {
+  width: 210px;
+  flex-shrink: 0;
   background: var(--bg2);
   border-right: 1px solid var(--border);
   display: flex;
@@ -144,28 +122,120 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   overflow: hidden;
 }
 
-.sidebar-header {
-  padding: 16px;
+.cat-sidebar-title {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 12px 14px 10px;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-dim);
   border-bottom: 1px solid var(--border);
   flex-shrink: 0;
 }
 
-.category-badge {
+.cat-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 8px 0;
+  scrollbar-width: thin;
+  scrollbar-color: var(--surface2) transparent;
+}
+
+.cat-list::-webkit-scrollbar { width: 4px; }
+.cat-list::-webkit-scrollbar-thumb { background: var(--surface2); border-radius: 4px; }
+
+.cat-region {
+  margin-bottom: 4px;
+}
+
+.cat-region-label {
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  padding: 8px 14px 4px;
+}
+
+.cat-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  padding: 7px 14px;
+  font-size: 12.5px;
+  text-align: left;
+  color: var(--text-muted);
+  transition: background 0.15s, color 0.15s;
+  position: relative;
+  border-left: 2px solid transparent;
+}
+
+.cat-item:hover { background: rgba(255,255,255,0.04); color: var(--text); }
+
+.cat-item.cat-item-active {
+  background: rgba(255,255,255,0.06);
+  color: var(--text);
+  border-left-color: var(--cat-color, var(--gold));
+}
+
+.cat-icon { font-size: 14px; flex-shrink: 0; }
+.cat-label { font-weight: 500; }
+
+.cat-active-bar {
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 3px;
+  height: 55%;
+  border-radius: 2px 0 0 2px;
+}
+
+/* ───────── Tree Layout ───────── */
+.tree-layout {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  flex: 1;
+  overflow: hidden;
+}
+
+/* ───────── Tree Panel ───────── */
+.tree-panel {
+  background: var(--bg3);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.tree-panel-header {
+  padding: 14px;
+  border-bottom: 1px solid var(--border);
+  flex-shrink: 0;
+}
+
+.tree-category-badge {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-family: 'Cinzel', serif;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 600;
-  color: var(--gold);
-  margin-bottom: 6px;
+  border: 1px solid;
+  border-radius: 20px;
+  padding: 3px 10px;
+  margin-bottom: 8px;
+  font-family: 'Cinzel', serif;
 }
 
-.sidebar-description {
-  font-size: 11.5px;
+.tree-panel-desc {
+  font-size: 11px;
   color: var(--text-muted);
   line-height: 1.5;
-  margin-bottom: 12px;
+  margin-bottom: 10px;
 }
 
 .search-box {
@@ -176,18 +246,18 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 
 .search-icon {
   position: absolute;
-  left: 10px;
+  left: 9px;
   color: var(--text-dim);
   pointer-events: none;
 }
 
 .search-input {
   width: 100%;
-  background: var(--bg3);
+  background: rgba(255,255,255,0.04);
   border: 1px solid var(--border-light);
   border-radius: 8px;
-  padding: 8px 32px 8px 32px;
-  font-size: 13px;
+  padding: 7px 30px 7px 30px;
+  font-size: 12.5px;
   color: var(--text);
   outline: none;
   transition: border-color 0.2s;
@@ -195,7 +265,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 
 .search-input::placeholder { color: var(--text-dim); }
-.search-input:focus { border-color: rgba(212, 168, 85, 0.5); }
+.search-input:focus { border-color: rgba(212, 168, 85, 0.4); }
 
 .search-clear {
   position: absolute;
@@ -213,37 +283,31 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .tree-container {
   flex: 1;
   overflow-y: auto;
-  padding: 8px 0;
+  padding: 6px 0;
   scrollbar-width: thin;
   scrollbar-color: var(--surface2) transparent;
 }
 
-.tree-container::-webkit-scrollbar { width: 5px; }
-.tree-container::-webkit-scrollbar-track { background: transparent; }
+.tree-container::-webkit-scrollbar { width: 4px; }
 .tree-container::-webkit-scrollbar-thumb { background: var(--surface2); border-radius: 4px; }
 
-.tree-node-wrapper {
-  position: relative;
-}
+.tree-node-wrapper { position: relative; }
 
 .tree-node {
   position: relative;
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 7px;
   width: 100%;
-  padding: 8px 12px 8px 16px;
-  font-size: 13px;
+  padding: 7px 10px 7px 14px;
+  font-size: 12.5px;
   text-align: left;
   color: var(--text);
-  transition: background 0.15s;
-  overflow: hidden;
+  transition: background 0.13s;
   border-left: 2px solid transparent;
 }
 
-.tree-node:hover {
-  background: rgba(255,255,255,0.04);
-}
+.tree-node:hover { background: rgba(255,255,255,0.04); }
 
 .tree-node.tree-node-selected {
   background: rgba(255,255,255,0.06);
@@ -271,25 +335,17 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   opacity: 0.6;
 }
 
-.node-symbol {
-  font-size: 14px;
-  flex-shrink: 0;
-}
-
-.node-name {
-  font-weight: 600;
-  color: var(--text);
-  flex-shrink: 0;
-}
+.node-symbol { font-size: 13px; flex-shrink: 0; }
+.node-name { font-weight: 600; color: var(--text); flex-shrink: 0; }
 
 .node-title {
-  font-size: 11px;
+  font-size: 10.5px;
   color: var(--text-dim);
   overflow: hidden;
   text-overflow: ellipsis;
   white-space: nowrap;
   flex: 1;
-  margin-left: 4px;
+  margin-left: 3px;
 }
 
 .children-count {
@@ -311,10 +367,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   border-radius: 2px 0 0 2px;
 }
 
-/* Children connector line */
-.tree-children {
-  position: relative;
-}
+.tree-children { position: relative; }
 
 .tree-children-connector {
   position: absolute;
@@ -325,23 +378,20 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   pointer-events: none;
 }
 
-/* Search results */
 .search-result-item {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 9px;
   width: 100%;
-  padding: 9px 16px;
+  padding: 8px 14px;
   text-align: left;
   color: var(--text);
-  font-size: 13px;
+  font-size: 12.5px;
   border-left: 2px solid transparent;
-  transition: background 0.15s;
+  transition: background 0.13s;
 }
 
-.search-result-item:hover {
-  background: rgba(255,255,255,0.04);
-}
+.search-result-item:hover { background: rgba(255,255,255,0.04); }
 
 .search-result-item.selected {
   background: rgba(255,255,255,0.06);
@@ -355,31 +405,33 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   font-size: 13px;
 }
 
-/* ───────── Sidebar Footer ───────── */
-.sidebar-footer {
-  padding: 10px 16px;
+.tree-panel-footer {
+  padding: 8px 14px;
   border-top: 1px solid var(--border);
-  font-size: 11px;
+  font-size: 10.5px;
   color: var(--text-dim);
   flex-shrink: 0;
 }
 
-/* ───────── Main Panel ───────── */
-.main-panel {
-  background: radial-gradient(ellipse at 30% 20%, rgba(50, 30, 100, 0.18) 0%, transparent 60%),
-              radial-gradient(ellipse at 80% 80%, rgba(20, 50, 80, 0.15) 0%, transparent 60%),
+/* ───────── Card Panel ───────── */
+.card-panel {
+  background: radial-gradient(ellipse at 30% 20%, rgba(50, 30, 100, 0.15) 0%, transparent 60%),
+              radial-gradient(ellipse at 80% 80%, rgba(20, 50, 80, 0.12) 0%, transparent 60%),
               var(--bg);
   overflow-y: auto;
   display: flex;
   align-items: flex-start;
   justify-content: center;
-  padding: 32px;
+  padding: 28px;
 }
+
+.card-panel::-webkit-scrollbar { width: 5px; }
+.card-panel::-webkit-scrollbar-thumb { background: var(--surface2); border-radius: 4px; }
 
 /* ───────── God Card ───────── */
 .god-card {
   width: 100%;
-  max-width: 540px;
+  max-width: 560px;
   background: var(--surface);
   border: 1px solid var(--border-light);
   border-radius: var(--radius-lg);
@@ -392,12 +444,10 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .god-card::before {
   content: '';
   position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 180px;
+  top: 0; left: 0; right: 0;
+  height: 200px;
   background: radial-gradient(ellipse at 50% -10%, var(--god-color, #3a2a6e) 0%, transparent 70%);
-  opacity: 0.25;
+  opacity: 0.2;
   pointer-events: none;
 }
 
@@ -410,8 +460,8 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 
 .god-symbol-ring {
-  width: 64px;
-  height: 64px;
+  width: 60px;
+  height: 60px;
   border-radius: 50%;
   border: 2px solid var(--god-color, var(--gold));
   display: flex;
@@ -419,16 +469,16 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   justify-content: center;
   flex-shrink: 0;
   background: rgba(0,0,0,0.3);
-  box-shadow: 0 0 20px var(--god-color, rgba(212,168,85,0.3)), inset 0 0 20px rgba(0,0,0,0.2);
+  box-shadow: 0 0 20px var(--god-color, rgba(212,168,85,0.3));
 }
 
-.god-symbol { font-size: 28px; }
+.god-symbol { font-size: 26px; }
 
 .god-header-text { flex: 1; }
 
 .god-name {
   font-family: 'Cinzel', serif;
-  font-size: 24px;
+  font-size: 22px;
   font-weight: 700;
   color: var(--text);
   line-height: 1.2;
@@ -436,7 +486,7 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 }
 
 .god-title {
-  font-size: 13px;
+  font-size: 12.5px;
   color: var(--gold);
   font-style: italic;
 }
@@ -445,8 +495,8 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   display: flex;
   align-items: center;
   justify-content: center;
-  width: 32px;
-  height: 32px;
+  width: 30px;
+  height: 30px;
   border-radius: 8px;
   color: var(--text-muted);
   background: rgba(255,255,255,0.05);
@@ -458,56 +508,54 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .god-card-divider {
   height: 2px;
   border-radius: 1px;
-  margin-bottom: 16px;
-  opacity: 0.6;
+  margin-bottom: 14px;
+  opacity: 0.5;
 }
 
 .god-domain-badge {
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 11.5px;
+  font-size: 11px;
   font-weight: 500;
   color: var(--text-muted);
   background: rgba(255,255,255,0.05);
   border: 1px solid var(--border);
   border-radius: 20px;
-  padding: 4px 12px;
-  margin-bottom: 16px;
+  padding: 3px 10px;
+  margin-bottom: 14px;
 }
 
 .god-description {
-  font-size: 13.5px;
+  font-size: 13px;
   color: var(--text-muted);
   line-height: 1.75;
-  margin-bottom: 20px;
-}
-
-.god-section {
   margin-bottom: 18px;
 }
+
+.god-section { margin-bottom: 16px; }
 
 .god-section-title {
   display: flex;
   align-items: center;
   gap: 6px;
-  font-size: 11px;
-  font-weight: 600;
-  letter-spacing: 0.08em;
+  font-size: 10.5px;
+  font-weight: 700;
+  letter-spacing: 0.09em;
   text-transform: uppercase;
   color: var(--text-dim);
-  margin-bottom: 10px;
+  margin-bottom: 8px;
 }
 
 .powers-grid {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 5px;
 }
 
 .power-tag {
-  font-size: 12px;
-  padding: 4px 10px;
+  font-size: 11.5px;
+  padding: 3px 9px;
   border-radius: 6px;
   border: 1px solid;
   color: var(--text);
@@ -517,23 +565,23 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 .epithets-list {
   display: flex;
   flex-wrap: wrap;
-  gap: 6px;
+  gap: 5px;
 }
 
 .epithet-tag {
-  font-size: 12px;
+  font-size: 11.5px;
   color: var(--text-muted);
   font-style: italic;
-  padding: 2px 8px;
+  padding: 2px 7px;
   background: rgba(255,255,255,0.04);
   border-radius: 4px;
 }
 
 .god-children-count {
-  font-size: 12px;
+  font-size: 11.5px;
   color: var(--text-dim);
-  margin-top: 8px;
-  padding-top: 16px;
+  margin-top: 6px;
+  padding-top: 14px;
   border-top: 1px solid var(--border);
 }
 
@@ -542,40 +590,40 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
   font-size: 15px;
 }
 
-/* ───────── Empty Card ───────── */
+/* ───────── Empty / Loading ───────── */
 .god-card-empty {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 16px;
+  gap: 14px;
   height: 300px;
   color: var(--text-dim);
-  font-size: 14px;
+  font-size: 13.5px;
   text-align: center;
 }
 
 .empty-icon {
-  font-size: 48px;
-  opacity: 0.3;
+  font-size: 52px;
+  opacity: 0.2;
   filter: grayscale(1);
 }
 
-/* ───────── Loading / Error ───────── */
-.loading-screen, .error-screen {
+.tree-loading, .tree-error {
   flex: 1;
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 16px;
+  gap: 14px;
   color: var(--text-muted);
-  font-size: 14px;
+  font-size: 13px;
+  height: 100%;
 }
 
 .loading-spinner {
-  width: 36px;
-  height: 36px;
+  width: 32px;
+  height: 32px;
   border: 3px solid var(--border);
   border-top-color: var(--gold);
   border-radius: 50%;
@@ -585,6 +633,4 @@ button { cursor: pointer; border: none; background: none; font-family: inherit; 
 @keyframes spin { to { transform: rotate(360deg); } }
 
 /* ───────── Scrollbar ───────── */
-.main-panel::-webkit-scrollbar { width: 6px; }
-.main-panel::-webkit-scrollbar-track { background: transparent; }
-.main-panel::-webkit-scrollbar-thumb { background: var(--surface2); border-radius: 4px; }
+.cat-list::-webkit-scrollbar-track { background: transparent; }
