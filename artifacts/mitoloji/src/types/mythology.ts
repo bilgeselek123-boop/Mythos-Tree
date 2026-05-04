@@ -34,7 +34,7 @@ export const CATEGORIES: Category[] = [
     label: "Yunan Mitolojisi",
     file: "yunan.json",
     icon: "⚡",
-    color: "#1a3a6b",
+    color: "#2a5a9b",
     region: "Akdeniz"
   },
   {
@@ -42,40 +42,56 @@ export const CATEGORIES: Category[] = [
     label: "Roma Mitolojisi",
     file: "roma.json",
     icon: "🏛️",
-    color: "#5a2a00",
+    color: "#8b4a00",
     region: "Akdeniz"
-  },
-  {
-    id: "kuzey",
-    label: "Kuzey Mitolojisi",
-    file: "kuzey.json",
-    icon: "🪬",
-    color: "#1a3a5a",
-    region: "Kuzey Avrupa"
   },
   {
     id: "misir",
     label: "Mısır Mitolojisi",
     file: "misir.json",
     icon: "𓂀",
-    color: "#7a5a00",
+    color: "#b8860b",
     region: "Afrika"
-  },
-  {
-    id: "hinduizm",
-    label: "Hindu Mitolojisi",
-    file: "hinduizm.json",
-    icon: "🕉️",
-    color: "#8b4000",
-    region: "Güney Asya"
   },
   {
     id: "mezopotamya",
     label: "Mezopotamya",
     file: "mezopotamya.json",
     icon: "🌙",
-    color: "#4a3a00",
+    color: "#6a5a00",
     region: "Orta Doğu"
+  },
+  {
+    id: "ibrahim",
+    label: "İbrahimi Dinler",
+    file: "ibrahim.json",
+    icon: "✡️",
+    color: "#1a5a8a",
+    region: "Orta Doğu"
+  },
+  {
+    id: "hinduizm",
+    label: "Hindu Mitolojisi",
+    file: "hinduizm.json",
+    icon: "🕉️",
+    color: "#cc6600",
+    region: "Güney Asya"
+  },
+  {
+    id: "kuzey",
+    label: "Kuzey Mitolojisi",
+    file: "kuzey.json",
+    icon: "🪬",
+    color: "#2a5a7a",
+    region: "Kuzey Avrupa"
+  },
+  {
+    id: "kelt",
+    label: "Kelt Mitolojisi",
+    file: "kelt.json",
+    icon: "🍀",
+    color: "#2a6a2a",
+    region: "Kuzey Avrupa"
   },
   {
     id: "japon",
@@ -86,11 +102,35 @@ export const CATEGORIES: Category[] = [
     region: "Uzak Doğu"
   },
   {
+    id: "cin",
+    label: "Çin Mitolojisi",
+    file: "cin.json",
+    icon: "🐉",
+    color: "#8b0000",
+    region: "Uzak Doğu"
+  },
+  {
     id: "aztek",
     label: "Aztek Mitolojisi",
     file: "aztek.json",
     icon: "🌞",
-    color: "#5a3a00",
+    color: "#7a4a00",
     region: "Amerika"
+  },
+  {
+    id: "maya",
+    label: "Maya Mitolojisi",
+    file: "maya.json",
+    icon: "🌿",
+    color: "#2a6a3a",
+    region: "Amerika"
+  },
+  {
+    id: "aborijin",
+    label: "Aborijin Mitolojisi",
+    file: "aborijin.json",
+    icon: "🌀",
+    color: "#8b4a10",
+    region: "Okyanusya"
   }
 ];
