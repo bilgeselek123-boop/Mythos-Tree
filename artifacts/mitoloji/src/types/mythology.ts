@@ -54,12 +54,12 @@ export const CATEGORIES: Category[] = [
     region: "Afrika"
   },
   {
-    id: "mezopotamya",
-    label: "Mezopotamya",
-    file: "mezopotamya.json",
-    icon: "🌙",
-    color: "#6a5a00",
-    region: "Orta Doğu"
+    id: "aborijin",
+    label: "Aborijin Mitolojisi",
+    file: "aborijin.json",
+    icon: "🌀",
+    color: "#8b4a10",
+    region: "Afrika & Okyanusya"
   },
   {
     id: "ibrahim",
@@ -68,6 +68,38 @@ export const CATEGORIES: Category[] = [
     icon: "✡️",
     color: "#1a5a8a",
     region: "Orta Doğu"
+  },
+  {
+    id: "mezopotamya",
+    label: "Mezopotamya",
+    file: "mezopotamya.json",
+    icon: "🌙",
+    color: "#6a5a00",
+    region: "Orta Doğu"
+  },
+  {
+    id: "iran",
+    label: "İran / Zerdüşt",
+    file: "iran.json",
+    icon: "🔥",
+    color: "#8b3a00",
+    region: "Orta Asya"
+  },
+  {
+    id: "turk",
+    label: "Türk & Altay Mitolojisi",
+    file: "turk.json",
+    icon: "🐺",
+    color: "#4a6a1a",
+    region: "Orta Asya"
+  },
+  {
+    id: "mogol",
+    label: "Moğol Mitolojisi",
+    file: "mogol.json",
+    icon: "🐎",
+    color: "#6a4a1a",
+    region: "Orta Asya"
   },
   {
     id: "hinduizm",
@@ -106,7 +138,7 @@ export const CATEGORIES: Category[] = [
     label: "Çin Mitolojisi",
     file: "cin.json",
     icon: "🐉",
-    color: "#8b0000",
+    color: "#9b0000",
     region: "Uzak Doğu"
   },
   {
@@ -124,13 +156,5 @@ export const CATEGORIES: Category[] = [
     icon: "🌿",
     color: "#2a6a3a",
     region: "Amerika"
-  },
-  {
-    id: "aborijin",
-    label: "Aborijin Mitolojisi",
-    file: "aborijin.json",
-    icon: "🌀",
-    color: "#8b4a10",
-    region: "Okyanusya"
   }
 ];
