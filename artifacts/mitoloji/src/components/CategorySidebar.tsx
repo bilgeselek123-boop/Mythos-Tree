@@ -6,9 +6,25 @@ interface CategorySidebarProps {
   onChange: (cat: Category) => void;
 }
 
-const REGIONS = ["Akdeniz", "Kuzey Avrupa", "Afrika", "Orta Doğu", "Güney Asya", "Uzak Doğu", "Amerika"];
+const REGION_ORDER = [
+  "Akdeniz",
+  "Afrika & Okyanusya",
+  "Afrika",
+  "Orta Doğu",
+  "Orta Asya",
+  "Güney Asya",
+  "Kuzey Avrupa",
+  "Uzak Doğu",
+  "Amerika",
+  "Okyanusya",
+];
 
 export function CategorySidebar({ activeId, onChange }: CategorySidebarProps) {
+  const allRegions = Array.from(new Set(CATEGORIES.map((c) => c.region)));
+  const REGIONS = REGION_ORDER.filter((r) => allRegions.includes(r)).concat(
+    allRegions.filter((r) => !REGION_ORDER.includes(r))
+  );
+
   const grouped = REGIONS.reduce<Record<string, typeof CATEGORIES>>((acc, region) => {
     acc[region] = CATEGORIES.filter((c) => c.region === region);
     return acc;
