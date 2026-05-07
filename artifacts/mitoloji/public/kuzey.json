@@ -14,7 +14,8 @@
       "powers": ["Devasa boyut", "Sonsuz güç", "Buz yaratma"],
       "epithets": ["İlk Dev", "Tüm Yaşamın Kaynağı", "Aurgelmir"],
       "childrenIds": ["buri"],
-      "color": "#1a3a6b"
+      "color": "#1a3a6b",
+      "attributes": ["Buz", "Dev Beden (Evrenin Yapı Malzemesi)", "Frost (Buzul Nefesi)"]
     },
     {
       "id": "buri",
@@ -28,7 +29,8 @@
       "powers": ["İlahi güç", "Tanrısallık"],
       "epithets": ["İlk Tanrı", "Tanrıların Kökü"],
       "childrenIds": ["borr"],
-      "color": "#2a4a7b"
+      "color": "#2a4a7b",
+      "attributes": ["Buzdan Özgürleşme", "Tuz Taşı", "İlk Işık"]
     },
     {
       "id": "borr",
@@ -42,7 +44,8 @@
       "powers": ["Tanrısal güç", "Yaratıcılık"],
       "epithets": ["Tanrıların Babası"],
       "childrenIds": ["odin", "vili", "ve"],
-      "color": "#3a5a8b"
+      "color": "#3a5a8b",
+      "attributes": ["Asa", "İskandinav Kılıcı"]
     },
     {
       "id": "odin",
@@ -56,7 +59,8 @@
       "powers": ["Bilgelik", "Kehanet", "Savaş stratejisi", "Şiir", "Rün büyüsü", "Ölüm yönetimi", "Metamorfoz"],
       "epithets": ["Allfather", "Einaugiger", "Wanderer", "Rünlerin Efendisi", "Savaşın Babası"],
       "childrenIds": ["thor", "baldr", "tyr", "vidar", "vali-god"],
-      "color": "#1a1a4a"
+      "color": "#1a1a4a",
+      "attributes": ["Gungnir (Mızrak)", "Hugin ve Munin (İki Karga)", "Sleipnir (8 Bacaklı At)", "Tek Göz", "Geniş Kenarlı Şapka", "Rün Taşları", "Geri Taht (Hlidskjalf)"]
     },
     {
       "id": "frigga",
@@ -70,7 +74,8 @@
       "powers": ["Kehanet", "Annelik koruma", "Dokumacılık", "Şifa"],
       "epithets": ["Asgard'ın Kraliçesi", "Tanrıların Annesi"],
       "childrenIds": ["baldr", "hodr"],
-      "color": "#4a2a6a"
+      "color": "#4a2a6a",
+      "attributes": ["İğ (Dokuma Aleti)", "Anahtarlar", "Beyaz Örtü", "Mistletoe (Ökseotu)"]
     },
     {
       "id": "thor",
@@ -84,7 +89,8 @@
       "powers": ["Gök gürültüsü", "Şimşek", "Mjölnir çekici", "Devasa güç", "Fırtına kontrolü"],
       "epithets": ["Gök Gürültüsü Tanrısı", "Mjölnir'in Efendisi", "Midgard'ın Koruyucusu"],
       "childrenIds": ["magni", "modi", "thrud"],
-      "color": "#cc2200"
+      "color": "#cc2200",
+      "attributes": ["Mjölnir (Büyülü Çekiç)", "Megingjord (Güç Kemeri)", "Jarngreipr (Demir Eldiveni)", "Kırmızı Sakal", "Keçi Arabası"]
     },
     {
       "id": "loki",
@@ -98,7 +104,8 @@
       "powers": ["Dönüşüm (şekil değiştirme)", "Hile ve aldatma", "Ateş", "Zekâ"],
       "epithets": ["Hile Ustası", "Asgard'ın Baş Belası", "Ateş Tanrısı", "Kıl Dönüştüren"],
       "childrenIds": ["fenrir", "jormungandr", "hel", "sleipnir", "narfi"],
-      "color": "#2a0a0a"
+      "color": "#2a0a0a",
+      "attributes": ["Mistletoe Oku (Baldr'a)", "Ağ (Balık Ağı - İcadı)", "Deri (Dönüşüm için)", "Zincir (Ceza)", "Yılan (Zehiri Damlatır)"]
     },
     {
       "id": "baldr",
@@ -112,7 +119,8 @@
       "powers": ["Işık yayma", "Güzellik", "İyi enerji"],
       "epithets": ["Işığın Tanrısı", "Tanrıların Sevgilisi", "Işık Prensi"],
       "childrenIds": ["forseti"],
-      "color": "#d4a855"
+      "color": "#d4a855",
+      "attributes": ["Beyaz Işık", "Mistletoe (Ölüm Sebebi)", "Altın Saç", "Altın Zırh"]
     },
     {
       "id": "tyr",
@@ -126,7 +134,8 @@
       "powers": ["Adalet", "Savaş stratejisi", "Cesaret verme"],
       "epithets": ["Tek Elli Tanrı", "Adaletin Efendisi"],
       "childrenIds": [],
-      "color": "#4a6a8b"
+      "color": "#4a6a8b",
+      "attributes": ["Kılıç", "Tek El (Sol El Fenrir'e Feda)", "Terazı", "Rün Taşı (Tiwaz)"]
     },
     {
       "id": "freyr",
@@ -140,7 +149,8 @@
       "powers": ["Bereket", "Güneş kontrolü", "Yağmur", "Bitki büyütme"],
       "epithets": ["Bereket Tanrısı", "Vanirler'in Efendisi", "Güneş Prensi"],
       "childrenIds": [],
-      "color": "#78621c"
+      "color": "#78621c",
+      "attributes": ["Skirnir (Kendiliğinden Savaşan Kılıç)", "Skidbladnir (Katlanan Büyülü Gemi)", "Gullinbursti (Altın Domuzu)", "Tahıl Başağı"]
     },
     {
       "id": "freyja",
@@ -154,7 +164,8 @@
       "powers": ["Aşk büyüsü", "Savaş gücü", "Seiðr sihri", "Kehanet", "Uçuş (kuzgun pelerinier)"],
       "epithets": ["Aşk Tanrıçası", "Savaş Valkyria", "Sihir Ustası"],
       "childrenIds": ["hnoss"],
-      "color": "#c2185b"
+      "color": "#c2185b",
+      "attributes": ["Brisingamen (Altın Kolye)", "Falcon Pelerin (Uçuş İçin)", "Kedi Arabası", "Kılıç", "Amber"]
     },
     {
       "id": "fenrir",
@@ -168,7 +179,8 @@
       "powers": ["Devasa boyut", "Sonsuz güç", "Her şeyi yeme"],
       "epithets": ["Dev Kurt", "Tanrıların Kâbusu", "Ragnarok'un Acısı"],
       "childrenIds": ["skoll", "hati"],
-      "color": "#1a1a1a"
+      "color": "#1a1a1a",
+      "attributes": ["Gleipnir (Büyülü Zincir)", "Dev Pençeler", "Açık Ağız (Dünyanın Sonu)"]
     },
     {
       "id": "jormungandr",
@@ -182,7 +194,8 @@
       "powers": ["Devasa boyut", "Zehirli nefes", "Deniz kontrolü"],
       "epithets": ["Dünya Yılanı", "Midgard'ın Yılanı", "Thor'un Laneti"],
       "childrenIds": [],
-      "color": "#006633"
+      "color": "#006633",
+      "attributes": ["Kendi Kuyruğu (Ouroboros)", "Zehirli Dil", "Dev Pullar", "Deniz Dalgaları"]
     },
     {
       "id": "hel",
@@ -196,7 +209,8 @@
       "powers": ["Ölüler üzerinde hâkimiyet", "Soğuk kontrolü", "Ruhları yönetme"],
       "epithets": ["Ölüler Kraliçesi", "Helheim'ın Efendisi"],
       "childrenIds": [],
-      "color": "#0f0f1a"
+      "color": "#0f0f1a",
+      "attributes": ["Yarım Canlı Yarım Ölü Yüz", "Tahta Kral Koltuğu", "Soğuk Duvarlar", "Taç"]
     },
     {
       "id": "heimdall",
@@ -210,7 +224,8 @@
       "powers": ["Süper görme", "Süper duyma", "Bifrost kontrolü", "Gjallarhorn borusu"],
       "epithets": ["Asgard'ın Gözü", "Işık Tanrısı", "Bifrost'un Bekçisi"],
       "childrenIds": [],
-      "color": "#d4a855"
+      "color": "#d4a855",
+      "attributes": ["Gjallarhorn (Dev Boru)", "Bifrost (Gökkuşağı Köprüsü)", "Altın Diş", "Kılıç (Hofud)"]
     },
     {
       "id": "vidar",
@@ -224,7 +239,8 @@
       "powers": ["Sessizlik", "Devasa güç", "İntikam"],
       "epithets": ["Sessiz Tanrı", "Odin'in İntikamcısı"],
       "childrenIds": [],
-      "color": "#1a3a1a"
+      "color": "#1a3a1a",
+      "attributes": ["Kalın Tabanlı Büyülü Ayakkabı", "Kılıç", "Orman"]
     },
     {
       "id": "skadi",
@@ -238,7 +254,8 @@
       "powers": ["Ok atma", "Kayak", "Kış kontrolü", "Av yeteneği"],
       "epithets": ["Kış Tanrıçası", "Av Tanrıçası", "Dağların Hanımı"],
       "childrenIds": [],
-      "color": "#3a6a9a"
+      "color": "#3a6a9a",
+      "attributes": ["Yay ve Ok", "Kayak (Kuzey Mitolojisinin Snowboard'u)", "Kar Ayakkabısı", "Kürk Manto"]
     }
   ]
 }

@@ -14,7 +14,8 @@
       "powers": ["Sonsuz güç", "Yaratım potansiyeli"],
       "epithets": ["İlksel Kaos", "Evrenin Yumurtası"],
       "childrenIds": ["pangu"],
-      "color": "#1a1a2a"
+      "color": "#1a1a2a",
+      "attributes": ["Sonsuz Boşluk", "Kozmik Yumurta", "Karanlık Sis"]
     },
     {
       "id": "pangu",
@@ -24,11 +25,12 @@
       "symbol": "🌍",
       "generation": 1,
       "parentIds": ["hundun"],
-      "description": "Pangu, Çin mitolojisinin yaratıcı tanrısıdır. Kozmik yumurtanın içinde 18.000 yıl uyuduktan sonra bir baltayla yumurtayı ikiye böldü: hafif ve berrak olan parçalar gökyüzüne yükseldi (Yang), ağır ve bulanık olanlar yere indi (Yin). Pangu gök ile yer arasında durarak her gün biraz daha büyüdü; 18.000 yıl sonra hayatını verdi ve bedeninden dünya oluştu.",
+      "description": "Pangu, Çin mitolojisinin yaratıcı tanrısıdır. Kozmik yumurtanın içinde 18.000 yıl uyuduktan sonra bir baltayla yumurtayı ikiye böldü: hafif olan kısımlar gökyüzüne yükseldi (Yang), ağır olanlar yere indi (Yin). Pangu gök ile yer arasında durarak büyüdü; hayatını verdi ve bedeninden dünya oluştu.",
       "powers": ["Evren yaratma", "Gökyüzünü yükseltme", "Doğayı şekillendirme"],
       "epithets": ["İlk İnsan", "Dünyanın Babası", "Kozmik Yaratıcı"],
       "childrenIds": ["nuwa", "fuxi"],
-      "color": "#4a6a2a"
+      "color": "#4a6a2a",
+      "attributes": ["Balta (Kozmik Yumurtayı Yarıyor)", "Dev Beden (Dünyayı Taşıyan)", "Yin-Yang Sembolü", "Ejder (Güç Simgesi)"]
     },
     {
       "id": "nuwa",
@@ -38,11 +40,12 @@
       "symbol": "🐍",
       "generation": 2,
       "parentIds": ["pangu"],
-      "description": "Nüwa, insanları yaratan ve dünyayı tufandan kurtaran tanrıçadır. Yılan vücutlu, insan yüzlü olarak tasvir edilir. Sarı topraktan insanları şekillendirdi; yorulunca bir ip kullanarak sıçrattığı çamur damlacıklarından sıradan insanları yarattı. Gökyüzünde açılan deliği beş renkli taşlarla kapattı.",
-      "powers": ["İnsanlık yaratma", "Gökyüzünü onarma", "Su kontrolü", "Evlilikleri düzenle"],
+      "description": "Nüwa, insanları yaratan ve dünyayı tufandan kurtaran tanrıçadır. Yılan vücutlu, insan yüzlü olarak tasvir edilir. Sarı topraktan insanları şekillendirdi. Gökyüzünde açılan deliği beş renkli taşlarla kapattı.",
+      "powers": ["İnsanlık yaratma", "Gökyüzünü onarma", "Su kontrolü", "Evlilikleri düzenleme"],
       "epithets": ["İnsanlığın Annesi", "Yılan Tanrıça", "Gökyüzü Tamircisi"],
       "childrenIds": [],
-      "color": "#6a3a8a"
+      "color": "#6a3a8a",
+      "attributes": ["Yılan Bedeni", "Beş Renkli Taş", "Saz (Şenü Aleti)", "Toprak (Kil)"]
     },
     {
       "id": "fuxi",
@@ -52,11 +55,12 @@
       "symbol": "☯️",
       "generation": 2,
       "parentIds": ["pangu"],
-      "description": "Fuxi, insanlığa ateş kullanmayı, av yapmayı, balık tutmayı ve pişirmeyi öğreten efsanevi ilk imparatordur. I Ching'in (Değişimler Kitabı) sekiz trigramını icat ettiğine inanılır. Nüwa'nın kardeşi ve eşidir. Yılan bedenlidir ve Çin medeniyetinin temellerini atmıştır.",
+      "description": "Fuxi, insanlığa ateş kullanmayı, av yapmayı, balık tutmayı ve pişirmeyi öğreten efsanevi ilk imparatordur. I Ching'in sekiz trigramını icat ettiğine inanılır. Nüwa'nın kardeşi ve eşidir.",
       "powers": ["Bilgelik", "Kehanet", "I Ching trigramları", "Medeniyeti öğretme"],
       "epithets": ["İlk İmparator", "Medeniyetin Atası", "Trigramların Ustası"],
       "childrenIds": [],
-      "color": "#4a8a3a"
+      "color": "#4a8a3a",
+      "attributes": ["Sekiz Trigram (Ba Gua)", "I Ching Kitabı", "Yılan Bedeni (Nüwa ile)", "Fisherman Net (Ağ İcadı)"]
     },
     {
       "id": "jade-emperor",
@@ -66,11 +70,12 @@
       "symbol": "👑",
       "generation": 3,
       "parentIds": [],
-      "description": "Yeşim İmparator (Yu Huang Shang Di), Çin folk dininin en yüce tanrısıdır. Göksel Saray'ın başında oturur ve tüm tanrılara, ruhlara ve insanlara hükmeder. Binlerce yıl süren meditasyon sonucunda bu konuma ulaşmıştır. Her yıl Çin Yeni Yılı öncesinde mutfak tanrısı Zao Jun, insanların davranışlarını ona rapor eder.",
+      "description": "Yeşim İmparator (Yu Huang Shang Di), Çin folk dininin en yüce tanrısıdır. Göksel Saray'ın başında oturur ve tüm tanrılara, ruhlara ve insanlara hükmeder. Binlerce yıl süren meditasyon sonucunda bu konuma ulaşmıştır.",
       "powers": ["Tüm tanrılara hükmetme", "Kader belirleme", "Göksel düzeni koruma"],
       "epithets": ["Yu Huang", "Gök İmparatoru", "Tüm Tanrıların Efendisi"],
       "childrenIds": ["xi-wangmu", "nezha"],
-      "color": "#d4a017"
+      "color": "#d4a017",
+      "attributes": ["Yeşim İmparator Tacı", "Yeşim Taşı Asa", "Dragon Tahtı (Longta)", "Sarı İmparator Elbisesi"]
     },
     {
       "id": "xi-wangmu",
@@ -80,11 +85,12 @@
       "symbol": "🍑",
       "generation": 4,
       "parentIds": ["jade-emperor"],
-      "description": "Xi Wangmu (Batı Ana Kraliçesi), ölümsüzlük şeftalisinin sahibidir. Her 3.000 yılda bir olgunlaşan bu şeftaliler ölümsüzlük sağlar. Tanrılar bu şeftalileri kutlamak için büyük ziyafet düzenler. Jade Emperor'un eşidir. Maymun Kral Sun Wukong, onun bahçesindeki şeftalileri çalmış ve kavga çıkmıştır.",
+      "description": "Xi Wangmu (Batı Ana Kraliçesi), ölümsüzlük şeftalisinin sahibidir. Her 3.000 yılda bir olgunlaşan bu şeftaliler ölümsüzlük sağlar. Maymun Kral Sun Wukong bahçesindeki şeftalileri çalmıştır.",
       "powers": ["Ölümsüzlük bahşetme", "Şifa", "Batı yönü kontrolü"],
       "epithets": ["Şeftali Kraliçesi", "Batı Kraliçesi", "Ölümsüzlüğün Sahibi"],
       "childrenIds": [],
-      "color": "#c2185b"
+      "color": "#c2185b",
+      "attributes": ["Ölümsüzlük Şeftalisi (Pantao)", "Phöniks (Kutsal Kuş)", "Tigren (Kaplan)", "Yeşim Taç"]
     },
     {
       "id": "sun-wukong",
@@ -94,11 +100,12 @@
       "symbol": "🐒",
       "generation": 4,
       "parentIds": [],
-      "description": "Sun Wukong, 'Batıya Yolculuk' (Journey to the West) destanının baş kahramanıdır. Bir taştan doğmuş, her türlü dönüşüme girebilen, olağanüstü güçlü maymun kraldır. Gök sarayında kaos çıkarınca Buda tarafından 500 yıl bir dağın altına hapsedildi. Sonradan Tang keşişine Hindistan yolculuğunda eşlik etti.",
-      "powers": ["72 dönüşüm", "Altın çubuk silahı", "Bulut sörfü", "Ölümsüzlük"],
+      "description": "Sun Wukong, 'Batıya Yolculuk' destanının baş kahramanıdır. Bir taştan doğmuş, olağanüstü güçlü maymun kraldır. Gök sarayında kaos çıkarınca Buda tarafından 500 yıl bir dağın altına hapsedildi.",
+      "powers": ["72 dönüşüm", "Bulut sörfü", "Ölümsüzlük", "Sonsuz güç"],
       "epithets": ["Büyük Sage", "Özgür Kral", "Maymun Kral"],
       "childrenIds": [],
-      "color": "#8b4000"
+      "color": "#8b4000",
+      "attributes": ["Ruyı Jingü Bang (Altın Çubuk)", "Bulut Pabuçları (Huiyun Lüe)", "Tavşan Tüyü Miğfer", "Altın Taç (Jingu Bang)", "Yeşim İmparator'un Zırhı"]
     },
     {
       "id": "guanyin",
@@ -108,11 +115,12 @@
       "symbol": "🪷",
       "generation": 3,
       "parentIds": [],
-      "description": "Guanyin, Budist-Taoist geleneğin merhamet tanrıçasıdır. Bodhisattva Avalokitesvara'nın Çin formu olup zamanla kadın figürine dönüşmüştür. Denizde kaybolanlara, doğum yapan annelere ve acı çeken herkese yardım eder. Çin kültüründe en çok sevilen ve tapınılan tanrısal figürdür.",
+      "description": "Guanyin, Budist-Taoist geleneğin merhamet tanrıçasıdır. Bodhisattva Avalokitesvara'nın Çin formu olup zamanla kadın figürine dönüşmüştür. Çin kültüründe en çok sevilen ve tapınılan tanrısal figürdür.",
       "powers": ["Şifa", "Merhamet", "Koruma", "Dilekleri gerçekleştirme"],
       "epithets": ["Sesleri Dinleyen", "Merhametin Tanrıçası", "Denizin Koruyucusu"],
       "childrenIds": [],
-      "color": "#9b59b6"
+      "color": "#9b59b6",
+      "attributes": ["Nilüfer Çiçeği", "Nectar (Şifalı Su Kabı)", "Söğüt Dalı", "Beyaz Giysiler", "Bazen Bin Kol"]
     },
     {
       "id": "dragon-king",
@@ -122,11 +130,12 @@
       "symbol": "🐉",
       "generation": 3,
       "parentIds": [],
-      "description": "Ejderha Kral (Long Wang), Çin mitolojisinde dört büyük denizi yöneten tanrısal ejderhadır. Yağmuru kontrol eder; kuraklıkta insanlar ona dua eder. Çin ejderhaları Batı mitolojisindeki gibi kötü değildir; aksine bolluk, güç ve iyi şansın simgesidir. Okyanus sarayında yaşar.",
-      "powers": ["Yağmur kontrolü", "Su yönetimi", "Deniz hâkimiyeti", "İklim"],
+      "description": "Ejderha Kral (Long Wang), dört büyük denizi yöneten tanrısal ejderhadır. Yağmuru kontrol eder. Çin ejderhaları bolluk, güç ve iyi şansın simgesidir.",
+      "powers": ["Yağmur kontrolü", "Deniz hâkimiyeti", "İklim"],
       "epithets": ["Dört Denizin Efendisi", "Yağmur Tanrısı"],
       "childrenIds": [],
-      "color": "#1a6b8a"
+      "color": "#1a6b8a",
+      "attributes": ["Ejderha Bedeni (Mavi-Yeşil)", "Mücevher (Dragon Pearl)", "Fırtına Bulutları", "Deniz Sarayı", "Üç Uçlu Mızrak"]
     },
     {
       "id": "guan-yu",
@@ -136,11 +145,12 @@
       "symbol": "⚔️",
       "generation": 4,
       "parentIds": [],
-      "description": "Guan Yu, tarihte gerçekten yaşamış (yaklaşık M.S. 160-220) bir savaşçıdır; ölümünden sonra tanrı mertebesine yükseltilmiştir. Üç Krallık dönemi'nin en ünlü generallerinden biridir. Sadakat ve cesaretin simgesidir. Hem savaşçılar hem de tüccarlar ona tapınır; Çin'in en çok tapınılan tanrılarından biridir.",
+      "description": "Guan Yu, tarihte gerçekten yaşamış bir savaşçıdır; ölümünden sonra tanrı mertebesine yükseltilmiştir. Sadakat ve cesaretin simgesidir.",
       "powers": ["Savaş gücü", "Adalet", "Koruma", "Sadakat"],
       "epithets": ["Savaş Tanrısı", "Kırmızı Yüzlü", "Sadakatin Simgesi"],
       "childrenIds": [],
-      "color": "#8b0000"
+      "color": "#8b0000",
+      "attributes": ["Glaive (Yeşil Ejderha Ay Bıçağı - Qinglong Yanyuedao)", "Kırmızı Yüz", "Uzun Yeşil Elbise", "Sakal"]
     }
   ]
 }

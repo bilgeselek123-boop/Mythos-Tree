@@ -14,7 +14,8 @@
       "powers": ["Sonsuz varlık", "Tüm şeylerin kaynağı", "Form ve kaos arasındaki geçiş"],
       "epithets": ["İlk Var Olan", "Sonsuz Boşluk"],
       "childrenIds": ["gaia", "tartaros", "niks", "erebos"],
-      "color": "#2d1b69"
+      "color": "#2d1b69",
+      "attributes": ["Sonsuz Boşluk", "Karanlık Uçurum"]
     },
     {
       "id": "gaia",
@@ -28,7 +29,8 @@
       "powers": ["Toprak kontrolü", "Kehanet", "Bereket verme", "Bitki büyütme", "Zemin sarsma"],
       "epithets": ["Büyük Ana", "Yeryüzü", "Toprak Ana", "Derin Göğüslü Gaia"],
       "childrenIds": ["uranos", "ourea", "pontos", "kronos", "rhea", "okeanos", "tethys", "hyperion", "theia", "koios", "phoibe", "mnomosyne", "themis", "atlas", "prometheus", "epimetheus"],
-      "color": "#166534"
+      "color": "#166534",
+      "attributes": ["Yılan", "Bolluk Boynuzu", "Meşe Ağacı", "Toprak"]
     },
     {
       "id": "tartaros",
@@ -42,7 +44,8 @@
       "powers": ["Karanlık kontrolü", "Yeraltı hakimiyeti", "Ruhları hapsettirme"],
       "epithets": ["Derin Uçurum", "Sonsuz Karanlık"],
       "childrenIds": ["tifon"],
-      "color": "#1a0a2e"
+      "color": "#1a0a2e",
+      "attributes": ["Zincir", "Karanlık Çukur", "Tunç Duvarlar"]
     },
     {
       "id": "niks",
@@ -56,7 +59,8 @@
       "powers": ["Gece kontrolü", "Kehanet", "Karanlık sihir", "Rüyaları yönetme"],
       "epithets": ["Gece Tanrıçası", "Karanlığın Anası"],
       "childrenIds": ["hypnos", "thanatos", "eris", "moirai"],
-      "color": "#0f0f1a"
+      "color": "#0f0f1a",
+      "attributes": ["Siyah At Arabası", "Yıldızlı Peçe", "Yarasa", "Karanlık Örtü"]
     },
     {
       "id": "erebos",
@@ -70,7 +74,8 @@
       "powers": ["Karanlık kontrolü", "Yeraltı yönetimi"],
       "epithets": ["Derin Karanlık", "Ölüm Gölgesi"],
       "childrenIds": ["aither", "hemera"],
-      "color": "#1a1a2e"
+      "color": "#1a1a2e",
+      "attributes": ["Karanlık Perde", "Gölge Örtüsü"]
     },
     {
       "id": "uranos",
@@ -84,7 +89,8 @@
       "powers": ["Gökyüzü kontrolü", "Hava olayları", "Yıldızları yönetme", "Kehanet"],
       "epithets": ["Derin Göklü", "Gökyüzü Babası"],
       "childrenIds": ["kronos", "rhea", "okeanos", "tethys", "hyperion", "theia", "koios", "phoibe", "mnomosyne", "themis", "kiklopes", "hekatonheirler"],
-      "color": "#1e3a5f"
+      "color": "#1e3a5f",
+      "attributes": ["Yıldızlı Taç", "Gökyüzü Küre", "Gümüş Orak (kaybolmuş)"]
     },
     {
       "id": "kronos",
@@ -98,7 +104,8 @@
       "powers": ["Zaman yönetimi", "Devasa güç", "Hasat kontrolü", "Yıldırım fırlatma"],
       "epithets": ["Eğri Düşünceli", "Yıkıcı Kronos", "Zamanın Efendisi"],
       "childrenIds": ["zeus", "hera", "poseidon", "hades", "demeter", "hestia"],
-      "color": "#4a2c6e"
+      "color": "#4a2c6e",
+      "attributes": ["Orak (Tırpan)", "Kum Saati", "Tahıl Başağı"]
     },
     {
       "id": "rhea",
@@ -112,7 +119,8 @@
       "powers": ["Bereket", "Doğa ile bağ", "Koruyuculuk"],
       "epithets": ["Büyük Ana", "Tanrıların Annesi"],
       "childrenIds": ["zeus", "hera", "poseidon", "hades", "demeter", "hestia"],
-      "color": "#7b3f00"
+      "color": "#7b3f00",
+      "attributes": ["Aslan", "Davul (Tympanum)", "Meşe Dalı", "Taş (Zeus'un Yerine)"]
     },
     {
       "id": "zeus",
@@ -126,7 +134,8 @@
       "powers": ["Yıldırım fırlatma", "Gök gürültüsü kontrolü", "Şimşek", "Hava kontrolü", "Tanrıları yönetme", "Kehanet", "Metamorfoz"],
       "epithets": ["Bulut Toplayıcı", "Şimşek Atan", "Tanrılar Babası", "Olimpos'un Efendisi"],
       "childrenIds": ["athena", "apollo", "artemis", "hermes", "ares", "hefaistos", "dionysos", "persephone", "herakles", "perseus", "helen", "kastor", "polydeukes", "minos"],
-      "color": "#1a3a6b"
+      "color": "#1a3a6b",
+      "attributes": ["Yıldırım Demeti", "Kartal", "Meşe Ağacı", "Kalkan (Aegis)", "Asa"]
     },
     {
       "id": "hera",
@@ -140,7 +149,8 @@
       "powers": ["Evlilik bağı", "Doğum yönetimi", "Hava kontrolü", "Hükümdarları koruyor"],
       "epithets": ["Büyük Gözlü", "Altın Taçlı", "Olimpos Kraliçesi"],
       "childrenIds": ["hefaistos", "ares", "hebe", "eileithyia"],
-      "color": "#6b1a3a"
+      "color": "#6b1a3a",
+      "attributes": ["Tavus Kuşu", "İnek", "Nar", "Altın Taç", "Asa (Skêptron)", "Lotus Çiçeği"]
     },
     {
       "id": "poseidon",
@@ -154,7 +164,8 @@
       "powers": ["Deniz kontrolü", "Deprem yaratma", "Fırtına çıkarma", "At yaratma", "Su altı yönetimi"],
       "epithets": ["Yeryüzünü Sallayan", "Denizin Babası", "At Tanrısı"],
       "childrenIds": ["triton", "polyphemos", "theseus"],
-      "color": "#0f3460"
+      "color": "#0f3460",
+      "attributes": ["Üç Dişli Mızrak (Trident)", "At", "Yunus", "Boğa", "Deniz Kabuğu"]
     },
     {
       "id": "hades",
@@ -168,7 +179,8 @@
       "powers": ["Ölüler üzerinde yönetim", "Görünmezlik", "Yeraltı zenginlikleri", "Ruh yönetimi"],
       "epithets": ["Görünmez", "Zengin", "Misafir Konuklayan Zeus"],
       "childrenIds": ["zagreus", "melinoe"],
-      "color": "#1a0a0a"
+      "color": "#1a0a0a",
+      "attributes": ["Görünmezlik Başlığı (Kynee)", "Kerberos (Üç Başlı Köpek)", "İki Uçlu Asa (Bident)", "Selvi Ağacı", "Nergis Çiçeği"]
     },
     {
       "id": "demeter",
@@ -182,7 +194,8 @@
       "powers": ["Bereket yönetimi", "Bitki büyütme", "Mevsim değişimi", "Tarım bereketlendirme"],
       "epithets": ["Altın Saçlı", "Güzel Saçlı", "Hasat Tanrıçası"],
       "childrenIds": ["persephone"],
-      "color": "#78621c"
+      "color": "#78621c",
+      "attributes": ["Buğday Başağı", "Meşale", "Bolluk Boynuzu (Cornucopia)", "Haşhaş", "Domuz"]
     },
     {
       "id": "hestia",
@@ -196,7 +209,8 @@
       "powers": ["Kutsal ateş", "Ev koruma", "Aile birliği"],
       "epithets": ["İlk ve Son Çocuk", "Ocak Tanrıçası"],
       "childrenIds": [],
-      "color": "#7a2a00"
+      "color": "#7a2a00",
+      "attributes": ["Kutsal Ocak (Hearth)", "Alev", "Örtü", "Keten Giysisi"]
     },
     {
       "id": "athena",
@@ -210,7 +224,8 @@
       "powers": ["Bilgelik", "Savaş stratejisi", "El sanatları", "Dokumaacılık", "Şehirleri koruma"],
       "epithets": ["Gözleri Parıldayan", "Pallad", "Şehir Koruyucusu", "Savaş Tanrıçası"],
       "childrenIds": [],
-      "color": "#b8860b"
+      "color": "#b8860b",
+      "attributes": ["Baykuş", "Zeytin Ağacı", "Kalkan (Aegis)", "Miğfer", "Mızrak", "Yılan"]
     },
     {
       "id": "apollo",
@@ -224,7 +239,8 @@
       "powers": ["Güneş kontrolü", "Kehanet", "Müzik", "Şifa", "Hastalık", "Ok atma"],
       "epithets": ["Uzaktan Vuran", "Gümüş Yaylı", "Delphik", "Işık Taşıyan"],
       "childrenIds": ["asklepios", "orpheus"],
-      "color": "#d4a017"
+      "color": "#d4a017",
+      "attributes": ["Gümüş Yay ve Ok", "Lir", "Defne Ağacı", "Kuzgun", "Kurt", "Güneş Arabası"]
     },
     {
       "id": "artemis",
@@ -238,7 +254,8 @@
       "powers": ["Ok atma", "Av yeteneği", "Doğa kontrolü", "Ay yönetimi", "Hayvan iletişimi"],
       "epithets": ["Altın Oklu", "Av Tanrıçası", "Ay Tanrıçası", "Ormanların Hanımı"],
       "childrenIds": [],
-      "color": "#3a5a8a"
+      "color": "#3a5a8a",
+      "attributes": ["Gümüş Yay ve Ok", "Geyik", "Ay", "Selvi Ağacı", "Meşale", "Ayı"]
     },
     {
       "id": "hermes",
@@ -252,7 +269,8 @@
       "powers": ["Süper hız", "Uçuş", "Ruhları rehberleme", "Ticaret bereket", "İkna gücü", "Hırsızlık"],
       "epithets": ["Haberciler Tanrısı", "Altın Değnekli", "Ruh Kılavuzu"],
       "childrenIds": ["pan"],
-      "color": "#c8a84b"
+      "color": "#c8a84b",
+      "attributes": ["Yılan Sarmalı Asa (Caduceus)", "Kanatlı Sandalet", "Kanatlı Şapka (Petasos)", "Lir", "Kese (Torbacık)"]
     },
     {
       "id": "ares",
@@ -266,7 +284,8 @@
       "powers": ["Savaş gücü", "Cesareti körükleme", "Silah uzmanlığı"],
       "epithets": ["Kargaşa Ustası", "Savaşın Öcü", "Thrasian", "Kanlı"],
       "childrenIds": ["eros", "phobos", "deimos", "harmonia"],
-      "color": "#8b0000"
+      "color": "#8b0000",
+      "attributes": ["Mızrak", "Miğfer", "Kalkan", "Köpek", "Akbaba", "Meşale"]
     },
     {
       "id": "hefaistos",
@@ -280,7 +299,8 @@
       "powers": ["Ateş kontrolü", "Üstün demircilik", "Mekanik yaratıcılık", "Silah yapımı"],
       "epithets": ["Ateş Tanrısı", "İki Bacaklı", "Zanaatkar"],
       "childrenIds": [],
-      "color": "#cc4400"
+      "color": "#cc4400",
+      "attributes": ["Çekiç", "Örs", "Körük (Demir Ocağı)", "Ateş Maşası", "Eşek"]
     },
     {
       "id": "afrodit",
@@ -294,7 +314,8 @@
       "powers": ["Aşk büyüsü", "Güzellik", "Arzu uyandırma", "İkna gücü"],
       "epithets": ["Altın", "Gülümseyen", "Güzellerin Güzeli", "Kypris"],
       "childrenIds": ["eros", "harmonia", "aeneas"],
-      "color": "#c2185b"
+      "color": "#c2185b",
+      "attributes": ["Gül", "Güvercin", "Kuğu", "Mersin Ağacı (Myrtle)", "Ayna", "Aşk Kemeri (Kestos)"]
     },
     {
       "id": "dionysos",
@@ -308,7 +329,8 @@
       "powers": ["Şarap yaratma", "Deli ettirme", "Bereket", "Yeniden diriliş", "Vecd hali"],
       "epithets": ["İki Doğumlu", "Serbest Bırakan", "Üzüm Tanrısı"],
       "childrenIds": ["priapus"],
-      "color": "#6a0dad"
+      "color": "#6a0dad",
+      "attributes": ["Tirsos (Sarmaşıklı Asa)", "Üzüm Asması", "Sarmaşık", "Leopar", "Kadeh (Kantharos)", "Çam Kozalağı"]
     },
     {
       "id": "persephone",
@@ -322,7 +344,8 @@
       "powers": ["Bitki büyütme", "Ölüleri yönetme", "Mevsimleri etkileme"],
       "epithets": ["Çiçek Getiren", "Yeraltı Kraliçesi", "Demir Kraliçe"],
       "childrenIds": ["zagreus", "melinoe"],
-      "color": "#9b59b6"
+      "color": "#9b59b6",
+      "attributes": ["Nar", "Meşale", "Nergis Çiçeği", "Buğday Başağı", "Geyik"]
     },
     {
       "id": "asklepios",
@@ -336,7 +359,8 @@
       "powers": ["Hastalık iyileştirme", "Ölüleri diriltme", "Bitkilerin şifalı özelliklerini bilme"],
       "epithets": ["Şifa Efendisi", "Işık Getiren"],
       "childrenIds": ["hygieia", "panakeia"],
-      "color": "#1a6b3a"
+      "color": "#1a6b3a",
+      "attributes": ["Yılan Sarmalı Asa (Asklepios Asası)", "Horoz", "Kutsal Köpek", "Şifalı Bitkiler"]
     },
     {
       "id": "eros",
@@ -350,7 +374,8 @@
       "powers": ["Aşka düşürme", "Nefrete sürükleme", "Uçuş", "Kalp oklaması"],
       "epithets": ["Okçu Tanrı", "Kanatlı Aşk"],
       "childrenIds": ["hedone"],
-      "color": "#e91e8c"
+      "color": "#e91e8c",
+      "attributes": ["Ok ve Yay", "Kanatlar", "Gül", "Altın Ok (Aşk)", "Kurşun Ok (Nefret)", "Meşale"]
     },
     {
       "id": "orpheus",
@@ -364,7 +389,8 @@
       "powers": ["Büyülü müzik", "Doğayı etkileme", "Hayvanları dize getirme", "Ruhları yatıştırma"],
       "epithets": ["Müzisyen", "Ölümsüz Ozan"],
       "childrenIds": [],
-      "color": "#4a1a6b"
+      "color": "#4a1a6b",
+      "attributes": ["Lir", "Defne Ağacı", "Papirüs (Şiir)"]
     },
     {
       "id": "herakles",
@@ -378,7 +404,8 @@
       "powers": ["Olağanüstü güç", "Dayanıklılık", "Savaş becerisi", "Hayvan hakimiyeti"],
       "epithets": ["Kalkan Taşıyan", "Güçlünün Güçlüsü", "Dünya Kurtarıcısı"],
       "childrenIds": [],
-      "color": "#8b4513"
+      "color": "#8b4513",
+      "attributes": ["Gürz (Ağır Sopa)", "Aslan Postu (Nemea)", "Yay ve Ok", "Zeytin Ağacı Sopası"]
     },
     {
       "id": "pan",
@@ -392,7 +419,8 @@
       "powers": ["Doğa kontrolü", "Çoban flütü", "Panik uyandırma", "Hayvanlarla iletişim"],
       "epithets": ["Keçi Bacaklı", "Sürülerin Koruyucusu"],
       "childrenIds": [],
-      "color": "#4a7c1e"
+      "color": "#4a7c1e",
+      "attributes": ["Pan Flütü (Syrinx)", "Keçi Ayakları ve Boynuzları", "Çoban Asası", "Çam Ağacı"]
     },
     {
       "id": "triton",
@@ -406,7 +434,8 @@
       "powers": ["Deniz dalgalarını yönetme", "Su altı nefesi", "Fırtına sakinleştirme"],
       "epithets": ["Derin Sesli", "Denizin Habercisi"],
       "childrenIds": [],
-      "color": "#006994"
+      "color": "#006994",
+      "attributes": ["Dev Deniz Kabuğu (Trompet)", "Üç Dişli Mızrak (Küçük)", "Balık Kuyruğu"]
     },
     {
       "id": "prometheus",
@@ -420,7 +449,8 @@
       "powers": ["Kehanet", "Ateş", "Yaratıcı düşünce", "İnsanları şekillendirme"],
       "epithets": ["Önceden Düşünen", "İnsanlığın Dostu"],
       "childrenIds": ["deukalion"],
-      "color": "#cc3700"
+      "color": "#cc3700",
+      "attributes": ["Ateş (Meşale)", "Zincir", "Kartal", "Kaya (Ceza Yeri)", "Kamış (Ateşi Saklayan)"]
     },
     {
       "id": "atlas",
@@ -434,7 +464,8 @@
       "powers": ["Sonsuz güç", "Astronomi bilgisi", "Gökyüzü yönetimi"],
       "epithets": ["Yorulmaz", "Gökyüzü Taşıyıcı"],
       "childrenIds": ["pleiadler", "kalypso"],
-      "color": "#334455"
+      "color": "#334455",
+      "attributes": ["Gök Küresi (Dünyayı Taşıyan)", "Yıldız Haritası", "Sütunlar"]
     },
     {
       "id": "hypnos",
@@ -444,53 +475,57 @@
       "symbol": "😴",
       "generation": 2,
       "parentIds": ["niks"],
-      "description": "Hypnos, uyku ve rüyanın tanrısıdır. Niks'in oğlu ve Thanatos'un ikiz kardeşidir. Haşhaş bitkisi onun simgesidir. Tanrıları bile uyutabilir; Zeus'u birkaç kez uyutmuştur. Yeraltı Ülkesi'nde, Lethe Nehri yakınında mağarasında yaşar.",
-      "powers": ["Uyutma", "Rüya yönetimi", "Tanrıları bile uyutabilme"],
-      "epithets": ["Uykunun Efendisi", "Ölümün İkiz Kardeşi"],
+      "description": "Hypnos, uykunun tanrısıdır. Niks'in oğlu, Thanatos'un ikiz kardeşidir. Lethe (Unutma Nehri) kıyısındaki mağarasında güneş ışığının hiç girmediği bir yerde yaşar. Haşhaş ile birlikte tasvir edilir.",
+      "powers": ["Derin uyku verme", "Rüya yönetimi", "Bilinç kaybı"],
+      "epithets": ["Uyku Efendisi", "Karanlığın Oğlu"],
       "childrenIds": ["morfeus"],
-      "color": "#2c3e50"
+      "color": "#2a2a4a",
+      "attributes": ["Haşhaş", "Kanatlar", "Uyku Boynuzu", "Lethe Suyu"]
     },
     {
       "id": "thanatos",
       "name": "Thanatos",
       "title": "Ölüm Tanrısı",
-      "domain": "Ölüm, Son Nefes",
-      "symbol": "⚰️",
+      "domain": "Ölüm, Barışçıl Son",
+      "symbol": "🕊️",
       "generation": 2,
       "parentIds": ["niks"],
-      "description": "Thanatos, kişiselleştirilmiş ölüm tanrısıdır. Niks'in oğlu ve Hypnos'un ikiz kardeşidir. Hades'e hizmet eder, ölümlülerin ruhlarını Yeraltı'ya götürür. Sisyphos onu zincire vurarak bir süre ölümü engelledi.",
-      "powers": ["Ölüm getirme", "Ruhları Ölüler Ülkesi'ne taşıma"],
-      "epithets": ["Demir Yürekli", "Tunç Kalpli", "Ölümün Düzeltilmezi"],
+      "description": "Thanatos, ölümün tanrısıdır; Hypnos'un ikiz kardeşidir. Ölüm tanrısı olmakla birlikte sakin ve barışçıl bir geçişi temsil eder; vahşet değil huzurlu son. Kanatları olan bir genç olarak tasvir edilir. Sizyf ve Herakles gibi kahramanlar tarafından kandırılmıştır.",
+      "powers": ["Ölüm getirme", "Ruhları koparma"],
+      "epithets": ["Ölüm Tanrısı", "Demir Kalpli"],
       "childrenIds": [],
-      "color": "#1a1a1a"
-    },
-    {
-      "id": "morfeus",
-      "name": "Morfeus",
-      "title": "Rüyalar Tanrısı",
-      "domain": "Rüyalar, Uyku, Kehanet",
-      "symbol": "💭",
-      "generation": 3,
-      "parentIds": ["hypnos"],
-      "description": "Morfeus, rüyaların tanrısıdır. Hypnos'un oğludur. İnsan kılığına girerek insanların rüyalarına girer ve onlara mesajlar iletir. Tanrıların haberlerini insanlara rüya yoluyla iletmekten sorumludur. Morphine'nin adı ondan gelir.",
-      "powers": ["Rüya şekillendirme", "İnsan kılığına girme", "Mesaj iletimi", "Uyku verme"],
-      "epithets": ["Rüyaların Efendisi", "Şekil Değiştiren"],
-      "childrenIds": [],
-      "color": "#4b0082"
+      "color": "#2a2a3a",
+      "attributes": ["Ters Meşale", "Kanatlar", "Kılıç", "Kum Saati"]
     },
     {
       "id": "tifon",
       "name": "Tifon",
-      "title": "Canavar Efendisi",
-      "domain": "Fırtına, Volkan, Kaos",
+      "title": "Canavar Babası",
+      "domain": "Kaos, Fırtına, Yıkım",
       "symbol": "🐉",
       "generation": 2,
-      "parentIds": ["tartaros", "gaia"],
-      "description": "Tifon, mitolojinin en korkunç yaratığıdır. Yüz yılan başlı, devasa boyutlardaydı. Gaia ve Tartaros'un oğludur. Zeus dahil tüm tanrıları kaçmak zorunda bıraktı; ancak Zeus onu yenip Sicilya'nın altına gömdü. Etna Yanardağı'nın altında yattığına inanılır.",
-      "powers": ["Fırtına kontrolü", "Devasa güç", "Yüz yılan başı", "Volkan püskürmeleri"],
-      "epithets": ["Korkunç", "Fırtınanın Babası"],
-      "childrenIds": ["khimaira", "kerberos", "hydra", "sphynx"],
-      "color": "#400010"
+      "parentIds": ["tartaros"],
+      "description": "Tifon, Tartaros ve Gaia'nın oğludur; mitolojinin en korkunç canavarıdır. Yüz ejderha başına sahip olan Tifon, tanrıları bile korkuttu. Zeus onu Etna Yanardağı'nın altına hapsetmiştir.",
+      "powers": ["Devasa yıkım gücü", "Volkanik ateş", "Fırtına"],
+      "epithets": ["Canavar Babası", "Ejderha Kral"],
+      "childrenIds": [],
+      "color": "#4a0a0a",
+      "attributes": ["Yüz Ejderha Başı", "Yılan Bedeni", "Volkanik Alev", "Etna Dağı"]
+    },
+    {
+      "id": "moirai",
+      "name": "Moirai (Kader Tanrıçaları)",
+      "title": "Kader Tanrıçaları",
+      "domain": "Kader, Ölüm, Yaşam İpi",
+      "symbol": "🧵",
+      "generation": 2,
+      "parentIds": ["niks"],
+      "description": "Moirai, kaderi yöneten üç tanrıçadır: Clotho (ipi büken), Lachesis (ipi ölçen) ve Atropos (ipi kesen). Zeus bile onlara itaat eder.",
+      "powers": ["Kader belirleme", "Yaşam ipini kontrol etme"],
+      "epithets": ["Üç Kader", "Kaçınılmazlar"],
+      "childrenIds": [],
+      "color": "#4a3a6a",
+      "attributes": ["Kader İpi (İğ)", "Makas (Atropos)", "Kitap (Kader Defteri)", "Terazı"]
     }
   ]
 }

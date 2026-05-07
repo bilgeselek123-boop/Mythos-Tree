@@ -10,11 +10,12 @@
       "symbol": "✡️",
       "generation": 0,
       "parentIds": [],
-      "description": "İbrahimi dinlerin (Yahudilik, Hristiyanlık, İslam) tamamında Tanrı tektir, mutlaktır ve her şeyin yaratıcısıdır. Yahudilikte YHWH (Yehova), Hristiyanlıkta Baba/Oğul/Kutsal Ruh üçlüğü, İslam'da ise Allah olarak anılır. Tüm üç din de Hz. İbrahim'in Tanrısı olduğunu kabul eder.",
+      "description": "İbrahimi dinlerin (Yahudilik, Hristiyanlık, İslam) tamamında Tanrı tektir, mutlaktır ve her şeyin yaratıcısıdır. Yahudilikte YHWH, Hristiyanlıkta Baba/Oğul/Kutsal Ruh, İslam'da Allah olarak anılır.",
       "powers": ["Her şeyi yaratma", "Her şeyi bilme", "Her yerde olma", "Mutlak güç"],
       "epithets": ["YHWH", "El Shaddai", "Allah", "Rab", "Baba"],
       "childrenIds": ["jibrail", "mikail", "israfil", "azrail", "iblis"],
-      "color": "#d4a017"
+      "color": "#d4a017",
+      "attributes": ["Nur (Kutsal Işık)", "Levh-i Mahfuz (Kader Levhası)", "Arş-ı Azam (Taht)", "Om/YHWH Sembolü"]
     },
     {
       "id": "jibrail",
@@ -24,11 +25,12 @@
       "symbol": "🪶",
       "generation": 1,
       "parentIds": ["tanri"],
-      "description": "Cebrail (İbranice Gabriel), tüm üç dinde de büyük öneme sahip vahiy melek'idir. Hz. Musa'ya Tevrat'ı, Hz. Meryem'e İsa'nın doğumunu ve Hz. Muhammed'e Kur'an-ı Kerim'i getirmiştir. 'Allahın Gücü' anlamına gelir. Daniel ve Zekeriya'ya da görünmüştür.",
+      "description": "Cebrail, tüm üç dinde büyük öneme sahip vahiy meleğidir. Hz. Musa'ya Tevrat'ı, Hz. Meryem'e İsa'nın doğumunu ve Hz. Muhammed'e Kur'an-ı Kerim'i getirmiştir.",
       "powers": ["Vahiy iletme", "Peygamberlere mesaj götürme", "Bilgelik"],
       "epithets": ["Vahiy Meleği", "Ruhül Kudüs", "Allah'ın Gücü"],
       "childrenIds": [],
-      "color": "#d4e8ff"
+      "color": "#d4e8ff",
+      "attributes": ["Beyaz Kanatlar (600 Kanat)", "Yeşil Taht Tüyü", "Vahiy Sayfaları", "Nurlu Işık"]
     },
     {
       "id": "mikail",
@@ -38,11 +40,12 @@
       "symbol": "⚔️",
       "generation": 1,
       "parentIds": ["tanri"],
-      "description": "Mikail (İbranice Michael, 'Tanrı gibi kim?'), büyük meleklerden biridir. İblis'e karşı savaşmış ve onu cennetten atmıştır. Yahudilikte İsrail'in koruyucu meleği, İslam'da yağmur ve rızkı yöneten melektir. Hristiyanlıkta gökyüzü ordularının komutanıdır.",
+      "description": "Mikail, büyük meleklerden biridir. İblis'e karşı savaşmış ve onu cennetten atmıştır. Yahudilikte İsrail'in koruyucu meleği, İslam'da yağmur ve rızkı yöneten melektir.",
       "powers": ["Savaş gücü", "Koruma", "Doğa kontrolü", "Adalet"],
       "epithets": ["Büyük Komutan", "İblis'in Yeneni", "İsrail'in Koruyucusu"],
       "childrenIds": [],
-      "color": "#c8a84b"
+      "color": "#c8a84b",
+      "attributes": ["Kılıç ve Kalkan", "Terazi (Adalet)", "Zırh", "Yeşil Kanatlar"]
     },
     {
       "id": "iblis",
@@ -52,11 +55,12 @@
       "symbol": "🔥",
       "generation": 1,
       "parentIds": ["tanri"],
-      "description": "İblis (Lucifer/Satan), başmelek iken kibrinden dolayı Tanrı'ya karşı çıkıp kovulmuştur. Yahudilikte ha-Satan (başvekil, savcı), Hristiyanlıkta Lucifer veya Şeytan, İslam'da ise Azazil ya da İblis adıyla bilinir. Hz. Adem'e secde etmeyi reddetti; kıyamete kadar insanları saptırmaya çalışmak için süre istedi.",
+      "description": "İblis, başmelek iken kibrinden dolayı Tanrı'ya karşı çıkıp kovulmuştur. Hz. Adem'e secde etmeyi reddetti; kıyamete kadar insanları saptırmaya çalışmak için süre istedi.",
       "powers": ["Vesvese", "Fitne", "Aldatma", "İnsanları test etme"],
       "epithets": ["Lucifer", "Şeytan", "Başdüşman", "Azazil"],
       "childrenIds": [],
-      "color": "#8b0000"
+      "color": "#8b0000",
+      "attributes": ["Ateş (Yaratıldığı Madde)", "Yılan (Cennet Efsanesi)", "Karanlık Kanatlar", "Fısıltı"]
     },
     {
       "id": "adem",
@@ -66,11 +70,12 @@
       "symbol": "🌱",
       "generation": 1,
       "parentIds": ["tanri"],
-      "description": "Adem, üç dinde de Tanrı'nın topraktan yarattığı ilk insandır. Cennette Havva ile yaşadı; yasak meyveden yedikten sonra cennetten kovuldu. İslam'da aynı zamanda ilk peygamber kabul edilir. İbranice 'adam' (insan) ve 'adama' (toprak) kelimeleriyle ilişkilidir.",
+      "description": "Adem, üç dinde de Tanrı'nın topraktan yarattığı ilk insandır. Cennette Havva ile yaşadı; yasak meyveden yedikten sonra cennetten kovuldu. İslam'da aynı zamanda ilk peygamber kabul edilir.",
       "powers": ["İlk insan", "İlk peygamber (İslam)"],
       "epithets": ["İlk İnsan", "Topraktan Yaratılan", "Halife"],
       "childrenIds": ["havva", "habil", "kabil", "set"],
-      "color": "#8b4000"
+      "color": "#8b4000",
+      "attributes": ["Toprak / Kil (Yaratıldığı)", "Cennet Bahçesi", "Yasak Meyve (Elma/Buğday)", "Yaprak (Örtü)"]
     },
     {
       "id": "havva",
@@ -80,11 +85,12 @@
       "symbol": "🍎",
       "generation": 1,
       "parentIds": ["adem"],
-      "description": "Havva, tüm üç dinde Adem'in eşi ve ilk kadındır. Adem'in kaburga kemiğinden yaratıldığına inanılır. Cennet bahçesinde yılanın (Şeytan'ın) kandırmasıyla yasak meyveden yedi ve Adem'e verdi; bu olay 'düşüş' olarak bilinir. İbranice Havvah 'yaşayan' anlamına gelir.",
+      "description": "Havva, tüm üç dinde Adem'in eşi ve ilk kadındır. Adem'in kaburga kemiğinden yaratıldığına inanılır. Cennet bahçesinde yılanın kandırmasıyla yasak meyveden yedi.",
       "powers": ["İlk anne", "Yaşam kaynağı"],
       "epithets": ["Yaşayanların Annesi", "İlk Kadın"],
       "childrenIds": ["habil", "kabil", "set"],
-      "color": "#c2185b"
+      "color": "#c2185b",
+      "attributes": ["Yasak Meyve (Elma/Buğday)", "Yaprak Giysi", "Yılan (Kandıran)", "Cennet Çiçeği"]
     },
     {
       "id": "nuh",
@@ -94,11 +100,12 @@
       "symbol": "🚢",
       "generation": 5,
       "parentIds": ["set"],
-      "description": "Hz. Nuh, tüm üç dinde büyük tufan efsanesinin kahramanıdır. Tanrı insanlığın bozulduğunu görünce Nuh'a bir gemi inşa etmesini emretti; her canlıdan bir çift alarak 40 gün süren tufandan kurtuldu. İslam'da 950 yıl yaşadığı ve 950 yıl insanları İslam'a davet ettiği belirtilir.",
+      "description": "Hz. Nuh, tüm üç dinde büyük tufan efsanesinin kahramanıdır. Tanrı insanlığın bozulduğunu görünce Nuh'a bir gemi inşa etmesini emretti; her canlıdan bir çift alarak 40 gün süren tufandan kurtuldu.",
       "powers": ["Gemi inşası", "İman gücü"],
       "epithets": ["Tufan Peygamberi", "Şeyhül Enbiya", "İkinci Adem"],
       "childrenIds": ["sam", "ham", "yafes"],
-      "color": "#4a7a8a"
+      "color": "#4a7a8a",
+      "attributes": ["Nuh'un Gemisi", "Zeytin Dalı (Güvercinin Getirdiği)", "Güvercin", "Şükran Sunağı"]
     },
     {
       "id": "ibrahim",
@@ -108,11 +115,12 @@
       "symbol": "🔥",
       "generation": 7,
       "parentIds": ["sam"],
-      "description": "Hz. İbrahim, üç büyük dinin ortak atası kabul edilir; bu yüzden bu dinlere 'İbrahimi dinler' denir. Putperest bir toplumdan çıkarak tek Tanrı'ya inandı. Nemrut tarafından ateşe atıldı; ateş onu yakmadı. Oğlu İsmail veya İshak'ı kurban etmeye hazırlandığında Tanrı onu engelledi. Kâbe'yi İsmail ile inşa etmiştir.",
+      "description": "Hz. İbrahim, üç büyük dinin ortak atasıdır. Putperest bir toplumdan çıkarak tek Tanrı'ya inandı. Nemrut tarafından ateşe atıldı; ateş onu yakmadı. Kâbe'yi İsmail ile inşa etmiştir.",
       "powers": ["İman gücü", "Ateşe dayanma", "Peygamberlik"],
       "epithets": ["Halilullah (Allah'ın Dostu)", "Dinlerin Atası", "Hanif"],
       "childrenIds": ["ismail", "ishak", "ishak-2"],
-      "color": "#d4a855"
+      "color": "#d4a855",
+      "attributes": ["Ateş (Nemrut'un Ateşi)", "Kâbe (İnşa Etti)", "Bıçak (Kurban)", "Koç (İkame Kurban)", "Millet-i İbrahim"]
     },
     {
       "id": "ismail",
@@ -122,11 +130,12 @@
       "symbol": "🕌",
       "generation": 8,
       "parentIds": ["ibrahim"],
-      "description": "Hz. İsmail, Hz. İbrahim'in Hacer'den olan oğludur. Kur'an'da peygamber olarak geçer. Babası İbrahim ile birlikte Mekke'deki Kâbe'yi inşa etti. Arap milletinin ve Hz. Muhammed'in soyunda geldiği silsilenin atası kabul edilir. Yahudilikte 'Yabani Eşek' diye anılır; çöllerde yaşamıştır.",
+      "description": "Hz. İsmail, Hz. İbrahim'in Hacer'den olan oğludur. Kur'an'da peygamber olarak geçer. Babası İbrahim ile birlikte Kâbe'yi inşa etti.",
       "powers": ["Peygamberlik", "Ok atma yeteneği"],
-      "epithets": ["Allah'ın İşitmesi", "Zibhullah (Kurban Edilecek olan)"],
+      "epithets": ["Allah'ın İşitmesi", "Zibhullah"],
       "childrenIds": ["muhammed-soy"],
-      "color": "#c8a84b"
+      "color": "#c8a84b",
+      "attributes": ["Kâbe (Taşları Taşıdı)", "Ok ve Yay", "Zemzem Suyu", "Kaya (Makam-ı İbrahim)"]
     },
     {
       "id": "ishak",
@@ -136,11 +145,12 @@
       "symbol": "✡️",
       "generation": 8,
       "parentIds": ["ibrahim"],
-      "description": "Hz. İshak, Hz. İbrahim'in Sara'dan olan oğludur. Yahudilikte babasıyla birlikte kurban edilmek üzere Moriyah Dağı'na götürülmüştür (Tevrat). Yakup'un babasıdır; dolayısıyla 12 İsrail Kabilesi'nin de atasıdır. İbranice İtzhak 'gülen' anlamına gelir; çünkü yaşlı annesi Sara onu doğurunca güldü.",
+      "description": "Hz. İshak, Hz. İbrahim'in Sara'dan olan oğludur. Yakup'un babasıdır; dolayısıyla 12 İsrail Kabilesi'nin de atasıdır.",
       "powers": ["Peygamberlik", "Bereket"],
       "epithets": ["Gülen", "İsrail'in Atası"],
       "childrenIds": ["yakup", "esav"],
-      "color": "#4a6a8a"
+      "color": "#4a6a8a",
+      "attributes": ["Koyun (Kurban)", "Sunak Taşı", "Kuyu (Berşeba)", "Berekat Duası"]
     },
     {
       "id": "yakup",
@@ -150,11 +160,12 @@
       "symbol": "🌟",
       "generation": 9,
       "parentIds": ["ishak"],
-      "description": "Hz. Yakup, İshak'ın oğlu ve 12 İsrail kabilesinin atasıdır. Bir meleğin saldırısından kurtularak 'İsrail' (Tanrı ile güreşen) adını aldı. İki karısı Lea ve Rahel ile iki cariyesinden 12 oğlu oldu; bunlardan 12 İsrail kabilesi türedi. Hz. Yusuf en sevdiği oğludur.",
+      "description": "Hz. Yakup, İshak'ın oğlu ve 12 İsrail kabilesinin atasıdır. Bir meleğin saldırısından kurtularak 'İsrail' (Tanrı ile güreşen) adını aldı.",
       "powers": ["Peygamberlik", "Müzakere yeteneği"],
       "epithets": ["İsrail", "12 Kabilenin Atası"],
       "childrenIds": ["yusuf", "yahuda", "levi", "diger-kardesler"],
-      "color": "#4a8a4a"
+      "color": "#4a8a4a",
+      "attributes": ["Merdiven (Yakup'un Merdiveni)", "Taş Yastık (Rüya)", "Asa", "Renkli Kaftan (Yusuf'un)"]
     },
     {
       "id": "yusuf",
@@ -164,11 +175,12 @@
       "symbol": "🌾",
       "generation": 10,
       "parentIds": ["yakup"],
-      "description": "Hz. Yusuf, Yakup'un en sevdiği oğludur. Kardeşleri tarafından kıskanılarak köle olarak satıldı. Mısır'da Potifar'ın evine geldi; çeşitli sınavlardan geçtikten sonra Firavun'un rüyasını tabir ederek vezir oldu. Aile yeniden kavuştu. Kur'an'da hikâyesi 'en güzel kıssa' olarak anılır.",
+      "description": "Hz. Yusuf, Yakup'un en sevdiği oğludur. Kardeşleri tarafından köle olarak satıldı. Mısır'da Firavun'un rüyasını tabir ederek vezir oldu.",
       "powers": ["Rüya tabiri", "Bilgelik", "Sabır", "Yönetim"],
-      "epithets": ["Rüya Tabircisi", "Mısır Veziri", "Sıddık (Doğru Sözlü)"],
+      "epithets": ["Rüya Tabircisi", "Mısır Veziri", "Sıddık"],
       "childrenIds": [],
-      "color": "#8b6914"
+      "color": "#8b6914",
+      "attributes": ["Renkli Kaftan (Kardeşlerinden)", "Rüya Sembolleri (7 Başak)", "Vezir Asası", "Mısır Tahtı"]
     },
     {
       "id": "musa",
@@ -178,11 +190,12 @@
       "symbol": "📜",
       "generation": 12,
       "parentIds": ["levi"],
-      "description": "Hz. Musa, tüm üç dinde saygın bir konuma sahip büyük peygamberdir. İsrailoğulları'nı Mısır esaretinden kurtardı; Kızıldeniz'i yardı. Sina Dağı'nda Tanrı'dan On Emir'i aldı; Tevrat/Tora kendisine indirildi. İslam'da en çok anılan peygamberdir.",
+      "description": "Hz. Musa, tüm üç dinde saygın bir konuma sahip büyük peygamberdir. İsrailoğulları'nı Mısır esaretinden kurtardı; Kızıldeniz'i yardı. Sina Dağı'nda On Emir'i aldı.",
       "powers": ["Mucizeler", "Denizi yarma", "Asa (yılan dönüşümü)", "Peygamberlik"],
-      "epithets": ["Kelimullah (Allah'ın Muhatap Tuttuğu)", "İsrail'in Kurtuluşçusu", "Tora'nın Alıcısı"],
+      "epithets": ["Kelimullah", "İsrail'in Kurtuluşçusu", "Tora'nın Alıcısı"],
       "childrenIds": [],
-      "color": "#3a5a8a"
+      "color": "#3a5a8a",
+      "attributes": ["Asa (Yılan Olur / Denizi Yarıyor)", "On Emir Levhası", "Yanmayan Çalı", "Çoban Kıyafeti"]
     },
     {
       "id": "davut",
@@ -192,11 +205,12 @@
       "symbol": "✡️",
       "generation": 14,
       "parentIds": ["yahuda"],
-      "description": "Hz. Davut, hem kral hem peygamberdir. Genç bir çobanken Filist savaşçısı Golyat'ı (Calut) sapanıyla devirdi. İsrail'in en büyük kralı oldu ve Kudüs'ü başkent yaptı. Zebur (Mezmurlar) ona indirilmiştir. İslam'da demir onu yumuşatabilirdi ve zırh yapmayı insanlara öğretti.",
+      "description": "Hz. Davut, hem kral hem peygamberdir. Genç bir çobanken sapanıyla Golyat'ı devirdi. İsrail'in en büyük kralı oldu ve Kudüs'ü başkent yaptı. Zebur ona indirilmiştir.",
       "powers": ["Müzik (Zebur okuma)", "Savaş yeteneği", "Demir işleme", "Peygamberlik"],
-      "epithets": ["Halil (Dost)", "Zebur Sahibi", "Golyat'ın Yeneni"],
+      "epithets": ["Halil", "Zebur Sahibi", "Golyat'ın Yeneni"],
       "childrenIds": ["suleyman"],
-      "color": "#c8a84b"
+      "color": "#c8a84b",
+      "attributes": ["Sapan (Golyat'a Karşı)", "Harp/Ud (Zebur Okuma)", "Kral Tacı ve Kalkan", "Demir Zırh"]
     },
     {
       "id": "suleyman",
@@ -206,11 +220,12 @@
       "symbol": "💍",
       "generation": 15,
       "parentIds": ["davut"],
-      "description": "Hz. Süleyman, tarihin en bilge hükümdarı olarak kabul edilir. Kudüs'te büyük tapınağı inşa etti. İslam geleneğinde cinlere, hayvanlara ve rüzgara hükmederdi; Süleyman Yüzüğü'yle bunları kontrol ederdi. Seba Kraliçesi Belkıs ile meşhur görüşmesi her üç dinde de önemli yer tutar.",
+      "description": "Hz. Süleyman, tarihin en bilge hükümdarı olarak kabul edilir. Kudüs'te büyük tapınağı inşa etti. İslam geleneğinde cinlere, hayvanlara ve rüzgara hükmederdi.",
       "powers": ["Cin yönetimi", "Hayvan dili", "Bilgelik", "Rüzgar kontrolü"],
       "epithets": ["Hikmet Sultanı", "Cinlerin Efendisi", "Tapınak Yapıcısı"],
       "childrenIds": [],
-      "color": "#d4a017"
+      "color": "#d4a017",
+      "attributes": ["Süleyman Yüzüğü (Mühür)", "Tapınak Planları (Kudüs)", "Rüzgar Arabası", "Karınca Konuşması"]
     },
     {
       "id": "isa",
@@ -220,11 +235,12 @@
       "symbol": "✝️",
       "generation": 16,
       "parentIds": ["maryam"],
-      "description": "Hz. İsa (İbranice Yeshua), Hristiyanlıkta Tanrı'nın insan bedenine girmiş biçimi (Tanrı'nın Oğlu) ve insanlığın günahlarına kefaret olarak çarmıha gerilen Kurtarıcı'dır. İslam'da ise Kelimullah (Allah'ın Kelimesi) ve önemli bir peygamberdir; çarmıha gerilmediği kabul edilir. Babasız doğmuş, ölüleri diriltmiş ve göğe yükselmiştir.",
+      "description": "Hz. İsa, Hristiyanlıkta Tanrı'nın insan bedenine girmiş biçimi ve insanlığın Kurtarıcısı'dır. İslam'da ise önemli bir peygamberdir. Babasız doğmuş, ölüleri diriltmiş ve göğe yükselmiştir.",
       "powers": ["Ölüleri diriltme", "Kör ve hasta iyileştirme", "Su üzerinde yürüme", "Mucizeler"],
-      "epithets": ["Mesih", "Tanrı'nın Oğlu", "İsanın Sözü", "Kelimullah", "Ruhullah"],
+      "epithets": ["Mesih", "Tanrı'nın Oğlu", "Kelimullah", "Ruhullah"],
       "childrenIds": [],
-      "color": "#4a6a8a"
+      "color": "#4a6a8a",
+      "attributes": ["Çarmıh (Haç)", "Balık Sembolü (İktus)", "Ekmek ve Şarap (Son Akşam Yemeği)", "Meşale/Nur"]
     },
     {
       "id": "maryam",
@@ -234,11 +250,12 @@
       "symbol": "🌺",
       "generation": 15,
       "parentIds": [],
-      "description": "Hz. Meryem, hem Hristiyanlıkta hem de İslam'da son derece saygın bir konuma sahiptir. Hristiyanlıkta 'Tanrı'nın Annesi' (Theotokos) olarak yüceltilir. İslam'da Kur'an'da adı geçen tek kadındır; ayrıca bir sure onun adını taşır (Meryem Suresi). Bakireliği her iki dinde de kabul edilir.",
+      "description": "Hz. Meryem, hem Hristiyanlıkta hem de İslam'da son derece saygın bir konuma sahiptir. Hristiyanlıkta 'Tanrı'nın Annesi' olarak yüceltilir. İslam'da Kur'an'da adı geçen tek kadındır.",
       "powers": ["Takva", "Bakirane doğum", "Şifa"],
       "epithets": ["Bakire Meryem", "Tanrı'nın Annesi", "En Seçkin Kadın"],
       "childrenIds": ["isa"],
-      "color": "#c2185b"
+      "color": "#c2185b",
+      "attributes": ["Mavi Örtü", "Lilye Çiçeği", "Tesbih (Rosary)", "Yıldız (Stella Maris)"]
     },
     {
       "id": "muhammed",
@@ -248,11 +265,12 @@
       "symbol": "☪️",
       "generation": 17,
       "parentIds": ["muhammed-soy"],
-      "description": "Hz. Muhammed (M.S. 570-632), İslam'ın son peygamberidir. Mekke'de doğdu; 40 yaşında Cebrail aracılığıyla ilk vahyi aldı. Kur'an-ı Kerim 23 yıl boyunca kendisine indirildi. Mekke'den Medine'ye hicret etti (622); İslam takviminin başlangıcı bu tarihtir. Hem din hem devlet kurucusu olarak insanlığı değiştirdi.",
+      "description": "Hz. Muhammed (M.S. 570-632), İslam'ın son peygamberidir. Mekke'de doğdu; 40 yaşında Cebrail aracılığıyla ilk vahyi aldı. Kur'an-ı Kerim 23 yıl boyunca kendisine indirildi.",
       "powers": ["Peygamberlik", "Mucizeler (Ay'ı yarma)", "Kur'an"],
-      "epithets": ["Resulullah", "Habiballah", "Nur-u Mücessem", "Son Peygamber"],
+      "epithets": ["Resulullah", "Habiballah", "Son Peygamber"],
       "childrenIds": [],
-      "color": "#1a3a6b"
+      "color": "#1a3a6b",
+      "attributes": ["Kur'an-ı Kerim", "Mühür (Hâtem-ün Nebiyin)", "Mescid-i Nebevi (Minareler)", "Yeşil Bayrak"]
     },
     {
       "id": "set",
@@ -262,11 +280,12 @@
       "symbol": "🌿",
       "generation": 2,
       "parentIds": ["adem", "havva"],
-      "description": "Set (Şit), Habil'in öldürülmesinden sonra Adem ile Havva'nın üçüncü oğludur. Tüm İbrahimi dinlerde İbrahim dahil tüm insanlığın onun soyundan geldiği kabul edilir. İslam'da Hz. Şit peygamber olarak da kabul edilir ve ona 50 sayfa vahiy indirildiği rivayet edilir.",
+      "description": "Set (Şit), Habil'in öldürülmesinden sonra Adem ile Havva'nın üçüncü oğludur. Tüm İbrahimi dinlerde insanlığın onun soyundan geldiği kabul edilir. İslam'da Hz. Şit peygamber olarak da kabul edilir.",
       "powers": ["Peygamberlik (İslam)", "Soyun devamı"],
       "epithets": ["Şit", "Bağışlanan", "İnsanlığın Sürdürücüsü"],
       "childrenIds": ["enos"],
-      "color": "#4a6a2a"
+      "color": "#4a6a2a",
+      "attributes": ["Soy Ağacı (Kökleri)", "Toprak", "50 Vahiy Sayfası (İslam)"]
     },
     {
       "id": "levi",
@@ -276,11 +295,12 @@
       "symbol": "📜",
       "generation": 10,
       "parentIds": ["yakup"],
-      "description": "Levi, Hz. Yakup'un oğullarından biridir ve Levi Kabilesi'nin atasıdır. Bu kabileden Hz. Musa ve Hz. Harun çıkmıştır. Levililer (Leviler), Yahudi geleneğinde tapınak hizmetleri ve din görevlileri olarak seçilmiştir.",
+      "description": "Levi, Hz. Yakup'un oğullarından biridir ve Levi Kabilesi'nin atasıdır. Bu kabileden Hz. Musa ve Hz. Harun çıkmıştır.",
       "powers": ["Kâhinlik", "Tapınak hizmeti"],
       "epithets": ["Kâhinlerin Atası", "Din Kabilesinin Başı"],
       "childrenIds": ["musa"],
-      "color": "#6a4a8a"
+      "color": "#6a4a8a",
+      "attributes": ["Kâhin Giysileri", "Menorah (Şamdan)", "Tabernak (Çadır Tapınak)", "Tapınak Levhası"]
     },
     {
       "id": "yahuda",
@@ -290,11 +310,12 @@
       "symbol": "🦁",
       "generation": 10,
       "parentIds": ["yakup"],
-      "description": "Yahuda, Yakup'un dördüncü oğludur ve Yahuda Kabilesi'nin atasıdır. 'Yahudi' kelimesi Yahuda'dan gelir. Hz. Davut ve Hz. İsa bu soydandır. Babasına 'Yahuda aslanı' olarak atıfta bulunulur.",
+      "description": "Yahuda, Yakup'un dördüncü oğludur ve Yahuda Kabilesi'nin atasıdır. 'Yahudi' kelimesi Yahuda'dan gelir. Hz. Davut ve Hz. İsa bu soydandır.",
       "powers": ["Soy taşıyıcılığı", "Liderlik"],
       "epithets": ["Yahuda Aslanı", "Kral Soyunun Atası"],
       "childrenIds": ["davut"],
-      "color": "#c8a84b"
+      "color": "#c8a84b",
+      "attributes": ["Aslan (Yahuda Aslanı)", "Kral Asası", "Kırmızı Bayrak"]
     },
     {
       "id": "maryam-2",
@@ -304,11 +325,12 @@
       "symbol": "🌹",
       "generation": 16,
       "parentIds": ["maryam"],
-      "description": "Hristiyanlıkta, özellikle Katolik ve Ortodoks geleneklerinde Meryem Ana çok özel bir yere sahiptir. Şefaatçi (aracı) olarak dua edilir. Lourdes, Fátima ve Guadalupe gibi yerlerde görüntülendiği kabul edilir. İkon ve heykellerle tapınaklarda yaşatılır.",
+      "description": "Hristiyanlıkta, özellikle Katolik ve Ortodoks geleneklerinde Meryem Ana çok özel bir yere sahiptir. Şefaatçi olarak dua edilir. Lourdes, Fátima ve Guadalupe gibi yerlerde görüntülendiği kabul edilir.",
       "powers": ["Şefaat", "Mucize", "Koruma"],
       "epithets": ["Theotokos", "Regina Caeli", "Lourdes Hanımı"],
       "childrenIds": [],
-      "color": "#3a5a8a"
+      "color": "#3a5a8a",
+      "attributes": ["Gül Çelengi", "Mavi Manto", "Taç (12 Yıldız)", "Tesbih (Rosary Boncukları)"]
     },
     {
       "id": "muhammed-soy",
@@ -318,11 +340,12 @@
       "symbol": "🌙",
       "generation": 12,
       "parentIds": ["ismail"],
-      "description": "Hz. Muhammed'in soyu İsmail'e kadar uzanır. Bu silsiledeki önemli isimler arasında Adnan, Fihr (Kureyş), Kusay, Haşim ve Abdullah (Hz. Muhammed'in babası) yer alır. Bu soy ağacı İslam geleneğinde Hz. Muhammed'in hem soyunu hem de toplumsal konumunu belirler.",
+      "description": "Hz. Muhammed'in soyu İsmail'e kadar uzanır. Bu silsiledeki önemli isimler arasında Adnan, Fihr (Kureyş), Kusay, Haşim ve Abdullah (Hz. Muhammed'in babası) yer alır.",
       "powers": ["Soy taşıma"],
       "epithets": ["Haşimiler", "Kureyş Kabilesi"],
       "childrenIds": ["muhammed"],
-      "color": "#4a4a2a"
+      "color": "#4a4a2a",
+      "attributes": ["Mekke (Yurt)", "Kâbe Anahtarı", "Soy Ağacı"]
     },
     {
       "id": "sam",
@@ -332,11 +355,12 @@
       "symbol": "🌟",
       "generation": 6,
       "parentIds": ["nuh"],
-      "description": "Sam, Hz. Nuh'un büyük oğludur. 'Sami diller' ve 'Sami halklar' adı ondan gelir. Yahudiler, Araplar, Aramiler, Asurlar ve diğer Orta Doğu halklarının atası sayılır. Tüm İbrahimi din mensupları onun soyundandır.",
+      "description": "Sam, Hz. Nuh'un büyük oğludur. 'Sami diller' ve 'Sami halklar' adı ondan gelir. Yahudiler, Araplar ve diğer Orta Doğu halklarının atası sayılır.",
       "powers": ["Peygamberlik soyu"],
       "epithets": ["Sami Halkların Atası", "Nuh'un En Değerli Oğlu"],
       "childrenIds": ["ibrahim"],
-      "color": "#8b6914"
+      "color": "#8b6914",
+      "attributes": ["Soy Ağacı", "Zeytinlik", "Antik Yazı Tabletleri"]
     }
   ]
 }

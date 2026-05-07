@@ -11,6 +11,7 @@ export interface God {
   epithets: string[];
   childrenIds: string[];
   color: string;
+  attributes?: string[];
 }
 
 export interface MythologyData {

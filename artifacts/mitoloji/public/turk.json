@@ -10,11 +10,12 @@
       "symbol": "🌌",
       "generation": 0,
       "parentIds": [],
-      "description": "Tengri, Türk ve Moğol halklarının en yüce gök tanrısıdır. 'Tanrı' kelimesinin kökenidir. Sonsuz mavi gökyüzünü temsil eder; Türkçede 'kök tengri' (mavi gök) olarak da anılır. Evrenin ve kaderin efendisidir; tüm canlılara yaşam ruhu (kut) verir. Büyük Han'ların gücünü ondan aldığına inanılırdı. Orhun Yazıtları'nda sıkça anılır.",
+      "description": "Tengri, Türk ve Moğol halklarının en yüce gök tanrısıdır. 'Tanrı' kelimesinin kökenidir. Sonsuz mavi gökyüzünü temsil eder. Evrenin ve kaderin efendisidir; tüm canlılara yaşam ruhu (kut) verir. Büyük Han'ların gücünü ondan aldığına inanılırdı. Orhun Yazıtları'nda sıkça anılır.",
       "powers": ["Kader belirleme", "Gök kontrolü", "Kut (yaşam ruhu) verme", "Egemenlik bahşetme"],
       "epithets": ["Kök Tengri", "Yüce Tengri", "Ebedi Gök", "Tanrı"],
       "childrenIds": ["ulgen", "erlik", "umai", "yer-su"],
-      "color": "#1a3a7a"
+      "color": "#1a3a7a",
+      "attributes": ["Mavi Gök Kubbet", "Sonsuz Ufuk", "Beyaz At (Kurban)", "Orhun Yazıtları"]
     },
     {
       "id": "ulgen",
@@ -24,11 +25,12 @@
       "symbol": "☀️",
       "generation": 1,
       "parentIds": ["tengri"],
-      "description": "Ülgen, Altay Şamanizm'inde Tengri'nin oğlu ya da tezahürüdür. Göğün en yüksek katında (16. ya da 17. kat) yaşar. İyilik ve aydınlığı temsil eder. Kamların (şamanların) yolculuk ettiği gökyüzü katmanlarında en üstte Ülgen bulunur. Ona kurban olarak yalnızca beyaz atlar kesilir. Erkek Kam'lar yüksek göklere çıktıklarında Ülgen'le görüşürler.",
+      "description": "Ülgen, Altay Şamanizm'inde Tengri'nin oğlu ya da tezahürüdür. Göğün en yüksek katında yaşar. İyilik ve aydınlığı temsil eder. Ona kurban olarak yalnızca beyaz atlar kesilir.",
       "powers": ["Işık yayma", "İyilik", "Yaşam verme", "Rüzgar kontrolü"],
       "epithets": ["Ak Ülgen", "Koca Ülgen", "Yüce Yaratıcı"],
       "childrenIds": ["maytere", "ot-ene"],
-      "color": "#d4a017"
+      "color": "#d4a017",
+      "attributes": ["Beyaz At (Kurban)", "Güneş Işığı", "Altın Asa", "Beyaz Renk (Saflık)"]
     },
     {
       "id": "erlik",
@@ -38,11 +40,12 @@
       "symbol": "🔥",
       "generation": 1,
       "parentIds": ["tengri"],
-      "description": "Erlik, Altay Şamanizm'inin en önemli kötü tanrısıdır. Tengri tarafından yaratılan ancak kibrinden dolayı yeraltına sürülen bir varlıktır. Yeraltı dünyasının (Alt Dünya) efendisidir. İnsanlara hastalık ve kötülük getirir. Dişi şamanlar (Udagan) genellikle Erlik ile ilişkilidir. Siyah kurbanlar ona adanır.",
+      "description": "Erlik, Altay Şamanizm'inin en önemli kötü tanrısıdır. Tengri tarafından yaratılan ancak kibrinden dolayı yeraltına sürülen bir varlıktır. Yeraltı dünyasının efendisidir. Dişi şamanlar (Udagan) genellikle Erlik ile ilişkilidir. Siyah kurbanlar ona adanır.",
       "powers": ["Hastalık getirme", "Ölüm", "Yeraltı yönetimi", "Kötülük"],
       "epithets": ["Kara Han", "Yeraltı Hanı", "Yerlik"],
       "childrenIds": ["karaş", "matyr"],
-      "color": "#1a0a0a"
+      "color": "#1a0a0a",
+      "attributes": ["Siyah At (Kurban)", "Demir Taht", "Zincir (Ruhları Bağlar)", "Yeraltı Ateşi"]
     },
     {
       "id": "umai",
@@ -52,11 +55,12 @@
       "symbol": "🌸",
       "generation": 1,
       "parentIds": ["tengri"],
-      "description": "Umay Ana (Umay Ene), Türk ve Altay mitolojisinin en önemli ana tanrıçasıdır. Doğum, bereket ve çocukların koruyucusudur. İnsan ruhunun (kut) bedenle birleşmesini sağlar. Orhun Yazıtları'nda adı geçen nadir tanrıçalardan biridir. 'Umay' kelimesi 'rahm' anlamına da gelir. Kunduz hayvanıyla özdeşleştirilir.",
+      "description": "Umay Ana (Umay Ene), Türk ve Altay mitolojisinin en önemli ana tanrıçasıdır. Doğum, bereket ve çocukların koruyucusudur. İnsan ruhunun (kut) bedenle birleşmesini sağlar. Orhun Yazıtları'nda adı geçen nadir tanrıçalardan biridir. 'Umay' kelimesi 'rahm' anlamına da gelir.",
       "powers": ["Doğum koruma", "Bereket", "Çocuk koruma", "Ruh yerleştirme"],
       "epithets": ["Umay Ene", "Ana Tanrıça", "Çocukların Koruyucusu"],
       "childrenIds": [],
-      "color": "#c2185b"
+      "color": "#c2185b",
+      "attributes": ["Beşik (Çocuk Koruyucu)", "Kunduz (Kutsal Hayvan)", "Beyaz Kuğu (Simge)", "Süt (Bereket)"]
     },
     {
       "id": "yer-su",
@@ -66,11 +70,12 @@
       "symbol": "🌊",
       "generation": 1,
       "parentIds": ["tengri"],
-      "description": "Yer-Su ('Yer ve Su'), Türk mitolojisinde toprak ve suların kolektif ruhlarıdır. Dağları, nehirleri, gölleri ve ormanları yönetir. Her yerin kendine özgü Yer-Su ruhu vardır. Bu ruhlar insanlara iyilik ya da kötülük yapabilir. Şamanlar Yer-Su ruhlarıyla iletişime geçerek doğanın dengesini sağlar.",
+      "description": "Yer-Su ('Yer ve Su'), Türk mitolojisinde toprak ve suların kolektif ruhlarıdır. Dağları, nehirleri, gölleri ve ormanları yönetir. Her yerin kendine özgü Yer-Su ruhu vardır. Şamanlar Yer-Su ruhlarıyla iletişime geçerek doğanın dengesini sağlar.",
       "powers": ["Toprak kontrolü", "Su yönetimi", "Doğa dengesi"],
       "epithets": ["İduk Yer", "Kutsal Toprak", "Su Ruhu"],
       "childrenIds": [],
-      "color": "#2a6a2a"
+      "color": "#2a6a2a",
+      "attributes": ["Kutsal Dağ", "Nehir Taşı", "Ağaç (Kutsal Ağaç)", "Su Sunağı"]
     },
     {
       "id": "kayra",
@@ -80,11 +85,12 @@
       "symbol": "∞",
       "generation": 0,
       "parentIds": [],
-      "description": "Kayra Han, bazı Altay geleneğinde Tengri'nin üzerinde ya da özü olan en yüce güçtür. 'Kayra' iyilik ve merhametle ilişkilidir. Bir bakıma soyut, tanımlanamayan yaratıcı ilke olarak kabul edilir.",
+      "description": "Kayra Han, bazı Altay geleneğinde Tengri'nin üzerinde ya da özü olan en yüce güçtür. 'Kayra' iyilik ve merhametle ilişkilidir. Soyut, tanımlanamayan yaratıcı ilke olarak kabul edilir.",
       "powers": ["Mutlak yaratım", "Egemenlik"],
       "epithets": ["En Yüce", "Merhamet Kaynağı"],
       "childrenIds": ["ulgen", "erlik"],
-      "color": "#2a2a5a"
+      "color": "#2a2a5a",
+      "attributes": ["Sonsuz Işık", "Altın Işın", "Kayra Sembolü (Hilal)"]
     },
     {
       "id": "otuken",
@@ -98,7 +104,8 @@
       "powers": ["Egemenlik verme", "Kut (kutsal güç)", "Toprakları koruma"],
       "epithets": ["Kutsal Orman", "Türk'ün Yurdu"],
       "childrenIds": [],
-      "color": "#3a6a1a"
+      "color": "#3a6a1a",
+      "attributes": ["Kutsal Orman", "Orhun Taşları (Yazıtlar)", "Bayrak Direği", "Meşe Ağacı"]
     },
     {
       "id": "kam",
@@ -108,11 +115,12 @@
       "symbol": "🥁",
       "generation": 2,
       "parentIds": ["ulgen"],
-      "description": "Kam (şaman), Türk ve Altay toplumlarında ruhlar dünyasıyla insanlar arasındaki aracıdır. Davulu ve giysisiyle kendinden geçerek (trans) gökyüzüne ya da yeraltına yolculuk yapar. Hastaları iyileştirir, kayıp ruhları bulur, fallar açar. Şamanizm, tüm Türk-Altay-Moğol halklarının ortak inancı olmuştur.",
+      "description": "Kam (şaman), Türk ve Altay toplumlarında ruhlar dünyasıyla insanlar arasındaki aracıdır. Davulu ve giysisiyle kendinden geçerek (trans) gökyüzüne ya da yeraltına yolculuk yapar. Hastaları iyileştirir, kayıp ruhları bulur.",
       "powers": ["Ruh dünyasına yolculuk", "Şifa", "Kehanet", "Ruh kovma"],
       "epithets": ["Kam", "Bakşı", "Şaman", "Ozan"],
       "childrenIds": [],
-      "color": "#6a3a1a"
+      "color": "#6a3a1a",
+      "attributes": ["Davul (Dünya Ağacı Resimli)", "Şaman Giysisi (Tüy ve Zincir)", "Asa", "Şaman Maskesi"]
     },
     {
       "id": "dede-korkut",
@@ -122,11 +130,12 @@
       "symbol": "🎵",
       "generation": 3,
       "parentIds": [],
-      "description": "Dede Korkut (Korkut Ata), Türk mitolojisinin yarı efsanevi bir ozanı ve bilgesidir. Kopuz (Türk sazı) çalarak destanlar anlatırdı. Adına ithaf edilen 'Dede Korkut Kitabı', Türk edebiyatının en önemli eserlerinden biridir. Ölümü uyku sırasında kandırmış; ama sonunda onu yenememiştir.",
+      "description": "Dede Korkut, Türk mitolojisinin yarı efsanevi ozanı ve bilgesidir. Kopuz çalarak destanlar anlatırdı. 'Dede Korkut Kitabı', Türk edebiyatının en önemli eserlerinden biridir. Ölümü uyku sırasında kandırmış; ama sonunda onu yenememiştir.",
       "powers": ["Kehanet", "Müzik", "Bilgelik", "Ölümü kandırma"],
       "epithets": ["Korkut Ata", "Ozanların Piri", "Türk'ün Bilgesi"],
       "childrenIds": [],
-      "color": "#8b6914"
+      "color": "#8b6914",
+      "attributes": ["Kopuz (Türk Sazı)", "Dede Korkut Kitabı", "Ak Saçlı Yaşlı Adam", "Destan Levhaları"]
     },
     {
       "id": "bozkurt",
@@ -136,11 +145,12 @@
       "symbol": "🐺",
       "generation": 1,
       "parentIds": ["tengri"],
-      "description": "Bozkurt, Türk mitolojisinin en kutsal hayvansal sembolüdür. Efsaneye göre Türklerin atası bir bozkurttur. Göktürk Kağanlığı'nın damgasında kurt başı yer alır. Ergenkon destanında demiri eriterek Türkleri dağdan çıkaran bir bozkurt önderlik eder. Türk dünyasında koruyucu ve rehber ruhtur.",
+      "description": "Bozkurt, Türk mitolojisinin en kutsal hayvansal sembolüdür. Efsaneye göre Türklerin atası bir bozkurttur. Göktürk Kağanlığı'nın damgasında kurt başı yer alır. Ergenkon destanında demiri eriterek Türkleri dağdan çıkaran bir bozkurt önderlik eder.",
       "powers": ["Rehberlik", "Koruma", "Güç", "Soy sembolü"],
       "epithets": ["Gök Kurt", "Ata Kurt", "Asena"],
       "childrenIds": [],
-      "color": "#7a7a4a"
+      "color": "#7a7a4a",
+      "attributes": ["Kurt Kafası (Damga)", "Gümüş Tüy", "Kurt Derisi", "Bozkır (Habitat)"]
     },
     {
       "id": "yol-tenis",
@@ -154,7 +164,8 @@
       "powers": ["Yolları güvenli kılma", "Yolcuları koruma"],
       "epithets": ["Yol Ruhu", "Gezginin Koruyucusu"],
       "childrenIds": [],
-      "color": "#8a6a3a"
+      "color": "#8a6a3a",
+      "attributes": ["Taş Yığını (Obo/Ovoo)", "Yol Gösterici Yıldız", "At Arabası", "Yön İşareti"]
     }
   ]
 }

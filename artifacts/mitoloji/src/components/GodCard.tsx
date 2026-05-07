@@ -1,6 +1,6 @@
 import { motion, AnimatePresence } from "framer-motion";
 import { God } from "@/types/mythology";
-import { X, Zap, Star, Crown } from "lucide-react";
+import { X, Zap, Star, Crown, Gem } from "lucide-react";
 
 interface GodCardProps {
   god: God | null;
@@ -41,6 +41,22 @@ export function GodCard({ god, onClose }: GodCardProps) {
           </div>
 
           <p className="god-description">{god.description}</p>
+
+          {god.attributes && god.attributes.length > 0 && (
+            <div className="god-section">
+              <h3 className="god-section-title">
+                <Gem size={14} />
+                Atribütler &amp; Semboller
+              </h3>
+              <div className="attributes-grid">
+                {god.attributes.map((attr) => (
+                  <span key={attr} className="attribute-tag" style={{ borderColor: god.color + "66", color: god.color }}>
+                    {attr}
+                  </span>
+                ))}
+              </div>
+            </div>
+          )}
 
           <div className="god-section">
             <h3 className="god-section-title">

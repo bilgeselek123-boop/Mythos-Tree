@@ -14,7 +14,8 @@
       "powers": ["Sonsuz varlık", "Tüm şeylerin kaynağı"],
       "epithets": ["İlk Belirsizlik"],
       "childrenIds": ["saturn", "ops", "janus"],
-      "color": "#2d1b69"
+      "color": "#2d1b69",
+      "attributes": ["Sonsuz Boşluk", "Karanlık"]
     },
     {
       "id": "janus",
@@ -28,7 +29,8 @@
       "powers": ["Zaman yönetimi", "Kapı açma/kapama", "Geçiş kontrolü", "Başlangıçları yönetme"],
       "epithets": ["İki Yüzlü", "Kapıların Efendisi", "Başlangıçların Tanrısı"],
       "childrenIds": [],
-      "color": "#4a3a8a"
+      "color": "#4a3a8a",
+      "attributes": ["İki Yüz", "Anahtar", "Asa", "Roma Kapısı (Janus Arches)"]
     },
     {
       "id": "saturn",
@@ -42,7 +44,8 @@
       "powers": ["Zaman yönetimi", "Bereket", "Tarım", "Medeniyet kurma"],
       "epithets": ["Altın Çağın Efendisi", "Hasat Tanrısı"],
       "childrenIds": ["jupiter", "juno", "neptunus", "pluto", "ceres", "vesta"],
-      "color": "#5a4a1a"
+      "color": "#5a4a1a",
+      "attributes": ["Orak (Tırpan)", "Tahıl Demeti", "Kum Saati", "Yılan (Uroboros)"]
     },
     {
       "id": "ops",
@@ -56,7 +59,8 @@
       "powers": ["Bereket", "Zenginlik", "Hasat bolluğu"],
       "epithets": ["Bolluk Tanrıçası", "Zenginliğin Annesi"],
       "childrenIds": ["jupiter", "juno", "neptunus", "pluto", "ceres", "vesta"],
-      "color": "#7a6a1a"
+      "color": "#7a6a1a",
+      "attributes": ["Bolluk Boynuzu (Cornucopia)", "Buğday Başağı", "Taç"]
     },
     {
       "id": "jupiter",
@@ -70,7 +74,8 @@
       "powers": ["Yıldırım fırlatma", "Hava kontrolü", "Adalet", "Tanrı ve insanları yönetme"],
       "epithets": ["Optimus Maximus", "En İyi En Büyük", "Roma'nın Babası"],
       "childrenIds": ["minerva", "apollo-r", "diana", "mercurius", "mars", "vulcanus", "bacchus", "hercules-r"],
-      "color": "#1a3a6b"
+      "color": "#1a3a6b",
+      "attributes": ["Yıldırım Demeti", "Kartal", "Meşe Ağacı", "Asa (Skêptron)", "Zafer Tacı (Laurel)"]
     },
     {
       "id": "juno",
@@ -84,7 +89,8 @@
       "powers": ["Evlilik koruma", "Doğum yönetimi", "Roma devletini koruma"],
       "epithets": ["Roma'nın Kraliçesi", "Juno Moneta", "Evliliğin Koruyucusu"],
       "childrenIds": ["mars", "vulcanus", "juventas"],
-      "color": "#6b1a3a"
+      "color": "#6b1a3a",
+      "attributes": ["Tavus Kuşu", "Altın Taç", "Nar", "Asa", "Kaz (Kutsal Hayvan)"]
     },
     {
       "id": "neptunus",
@@ -98,7 +104,8 @@
       "powers": ["Deniz kontrolü", "Deprem yaratma", "Fırtına", "At yaratma"],
       "epithets": ["Denizin Efendisi", "Yeryüzünü Sallayan"],
       "childrenIds": ["triton-r"],
-      "color": "#0f3460"
+      "color": "#0f3460",
+      "attributes": ["Üç Dişli Mızrak (Trident)", "At", "Yunus", "Deniz Kabuğu"]
     },
     {
       "id": "pluto",
@@ -112,7 +119,8 @@
       "powers": ["Ölüler dünyası yönetimi", "Zenginlik", "Görünmezlik"],
       "epithets": ["Zengin", "Yeraltının Efendisi"],
       "childrenIds": [],
-      "color": "#1a0a0a"
+      "color": "#1a0a0a",
+      "attributes": ["Görünmezlik Başlığı", "Pitchfork (İki Uçlu Mızrak)", "Selvi Ağacı", "Altın ve Gümüş Madenler"]
     },
     {
       "id": "ceres",
@@ -126,7 +134,8 @@
       "powers": ["Bereket yönetimi", "Tahıl büyütme", "Mevsimleri kontrol etme"],
       "epithets": ["Tahıl Tanrıçası", "Meyvelerin Annesi"],
       "childrenIds": ["proserpina"],
-      "color": "#78621c"
+      "color": "#78621c",
+      "attributes": ["Buğday Demeti", "Meşale", "Bolluk Boynuzu", "Haşhaş", "Domuz"]
     },
     {
       "id": "vesta",
@@ -140,7 +149,8 @@
       "powers": ["Kutsal ateş", "Ev ve devlet koruma", "Aile birliği"],
       "epithets": ["Ocak Tanrıçası", "Bakirelerin Koruyucusu", "Roma'nın Kalbi"],
       "childrenIds": [],
-      "color": "#7a2a00"
+      "color": "#7a2a00",
+      "attributes": ["Vesta Ateşi (Kutsal Ocak)", "Beyaz Örtü", "Eşek (Kutsal Hayvan)", "Su Kabı"]
     },
     {
       "id": "minerva",
@@ -154,7 +164,8 @@
       "powers": ["Bilgelik", "Savaş stratejisi", "El sanatları", "Şiir ve müzik"],
       "epithets": ["Bilginin Tanrıçası", "Tıbbın Hâmisi"],
       "childrenIds": [],
-      "color": "#b8860b"
+      "color": "#b8860b",
+      "attributes": ["Baykuş", "Zeytin Ağacı", "Miğfer", "Kalkan", "Mızrak", "Dokuma Tezgâhı"]
     },
     {
       "id": "mars",
@@ -166,9 +177,10 @@
       "parentIds": ["jupiter", "juno"],
       "description": "Mars, Ares'in Roma karşılığıdır ancak Roma'da çok daha saygın ve önemli bir tanrıdır. Jüpiter'den sonra Roma panteonunun en önemli tanrısıdır. Mars aynı zamanda tarımın koruyucusudur. Romulus ve Remus'un babasıdır; bu yüzden Roma'nın soyunun atası sayılır.",
       "powers": ["Savaş gücü", "Cesareti körükleme", "Roma'yı koruma", "Tarım bereketlendirme"],
-      "epithets": ["Savaşın Babası", "Roma'nın Koruyucusu", "Demir Kalplı"],
+      "epithets": ["Savaşın Babası", "Roma'nın Koruyucusu", "Demir Kalpli"],
       "childrenIds": ["romulus", "remus"],
-      "color": "#8b0000"
+      "color": "#8b0000",
+      "attributes": ["Mızrak", "Miğfer", "Kalkan", "At", "Kurt (Kutsal Hayvan)", "Meşe Ağacı"]
     },
     {
       "id": "venus",
@@ -182,7 +194,8 @@
       "powers": ["Aşk büyüsü", "Güzellik", "Arzu uyandırma", "Roma soyunu koruma"],
       "epithets": ["Güzelliğin Tanrıçası", "Roma'nın Anası", "Denizden Doğan"],
       "childrenIds": ["cupidus", "aeneas"],
-      "color": "#c2185b"
+      "color": "#c2185b",
+      "attributes": ["Gül", "Güvercin", "Kuğu", "Mersin Ağacı", "Ayna", "Deniz Kabuğu"]
     },
     {
       "id": "mercurius",
@@ -196,7 +209,8 @@
       "powers": ["Süper hız", "Uçuş", "Ticaret bereketlendirme", "Ruhları rehberleme"],
       "epithets": ["Tanrıların Habercisi", "Hızlı Ayaklı", "Tüccarların Koruyucusu"],
       "childrenIds": ["faunus"],
-      "color": "#c8a84b"
+      "color": "#c8a84b",
+      "attributes": ["Caduceus (Yılan Sarmalı Asa)", "Kanatlı Sandalet", "Kanatlı Şapka", "Para Kesesi", "Lir"]
     },
     {
       "id": "vulcanus",
@@ -210,7 +224,8 @@
       "powers": ["Ateş kontrolü", "Demircilik", "Silah yapımı", "Volkan kontrolü"],
       "epithets": ["Ateş Ustası", "Volkanların Efendisi"],
       "childrenIds": [],
-      "color": "#cc4400"
+      "color": "#cc4400",
+      "attributes": ["Çekiç", "Örs", "Körük", "Volkan", "Ateş Maşası"]
     },
     {
       "id": "diana",
@@ -224,7 +239,8 @@
       "powers": ["Ok atma", "Av yeteneği", "Ay yönetimi", "Doğum koruma"],
       "epithets": ["Avın Tanrıçası", "Ay Tanrıçası", "Ormanların Kraliçesi"],
       "childrenIds": [],
-      "color": "#3a5a8a"
+      "color": "#3a5a8a",
+      "attributes": ["Yay ve Ok", "Geyik", "Ay", "Av Köpeği", "Meşale", "Sandalet"]
     },
     {
       "id": "apollo-r",
@@ -238,7 +254,8 @@
       "powers": ["Güneş kontrolü", "Kehanet", "Müzik", "Şifa", "Ok atma"],
       "epithets": ["Işık Tanrısı", "Gümüş Yaylı", "Augustus'un Hamisi"],
       "childrenIds": ["aesculapius"],
-      "color": "#d4a017"
+      "color": "#d4a017",
+      "attributes": ["Gümüş Yay", "Lir", "Defne Ağacı", "Tripod (Delfi Kehâneti)", "Kuzgun"]
     },
     {
       "id": "bacchus",
@@ -252,7 +269,8 @@
       "powers": ["Şarap yaratma", "Vecd hali", "Bereket", "Deli ettirme"],
       "epithets": ["Özgürleştiren", "Şarap Tanrısı", "Sevinç Veren"],
       "childrenIds": [],
-      "color": "#6a0dad"
+      "color": "#6a0dad",
+      "attributes": ["Tirsos (Sarmaşıklı Asa)", "Üzüm Asması", "Kadeh (Kylix)", "Sarmaşık Çelengi", "Panter"]
     },
     {
       "id": "romulus",
@@ -266,7 +284,8 @@
       "powers": ["Savaş gücü", "Liderlik", "Devlet kurma"],
       "epithets": ["Roma'nın Babası", "Quirinus"],
       "childrenIds": [],
-      "color": "#8b0a0a"
+      "color": "#8b0a0a",
+      "attributes": ["Mızrak ve Kalkan", "Kurt (Dişi Kurt - Lupa)", "Sepet (Tibere'de Bulundukları)", "Kraliyet Asası"]
     },
     {
       "id": "remus",
@@ -280,7 +299,8 @@
       "powers": ["Savaş gücü", "Cesaret"],
       "epithets": ["Kardeş Prens"],
       "childrenIds": [],
-      "color": "#5a0a0a"
+      "color": "#5a0a0a",
+      "attributes": ["Kalkan", "Kurt (Dişi Kurt)", "Kılıç"]
     },
     {
       "id": "proserpina",
@@ -294,7 +314,8 @@
       "powers": ["Bitki büyütme", "Yeraltı yönetimi", "Mevsimleri etkileme"],
       "epithets": ["Yeraltı Kraliçesi", "Baharın Tanrıçası"],
       "childrenIds": [],
-      "color": "#9b59b6"
+      "color": "#9b59b6",
+      "attributes": ["Nar", "Meşale", "Nergis Çiçeği", "Buğday"]
     },
     {
       "id": "cupidus",
@@ -308,7 +329,8 @@
       "powers": ["Aşka düşürme", "Ok atma", "Uçuş"],
       "epithets": ["Okçu Aşk", "Kanatlı Sevda"],
       "childrenIds": ["voluptas"],
-      "color": "#e91e8c"
+      "color": "#e91e8c",
+      "attributes": ["Altın Ok (Aşk)", "Kurşun Ok (Nefret)", "Yay", "Kanatlar", "Gözleri Bağlı Bant", "Meşale"]
     },
     {
       "id": "faunus",
@@ -322,7 +344,8 @@
       "powers": ["Doğa kontrolü", "Kehanet", "Bereket verme", "Hayvanlarla iletişim"],
       "epithets": ["Çobanların Tanrısı", "Ormanların Sesi"],
       "childrenIds": [],
-      "color": "#4a7c1e"
+      "color": "#4a7c1e",
+      "attributes": ["Pan Flütü", "Keçi Ayakları ve Boynuzları", "Çoban Asası", "Çam Ağacı", "Kürk"]
     }
   ]
 }

@@ -10,11 +10,12 @@
       "symbol": "🔥",
       "generation": 0,
       "parentIds": [],
-      "description": "Ahura Mazda ('Bilge Efendi'), Zerdüştlüğün en yüce tanrısıdır. Tüm iyiliğin, ışığın ve gerçeğin kaynağıdır. Zerdüşt peygambere ilham veren ve Avesta'nın ilahi sözlerini aktaran varlıktır. Angra Mainyu (kötülük) ile ebedi bir mücadele içindedir; ancak nihayetinde iyilik galip gelecektir. Sembolü, kanatlı güneş diski (Faravahar) olarak tasvir edilir.",
-      "powers": ["Her şeyi yaratma", "Işık", "Bilgelik", "Doğruluğu koruyan"],
+      "description": "Ahura Mazda ('Bilge Efendi'), Zerdüştlüğün en yüce tanrısıdır. Tüm iyiliğin, ışığın ve gerçeğin kaynağıdır. Zerdüşt peygambere ilham veren ve Avesta'nın ilahi sözlerini aktaran varlıktır. Angra Mainyu (kötülük) ile ebedi bir mücadele içindedir.",
+      "powers": ["Her şeyi yaratma", "Işık", "Bilgelik", "Doğruluğu koruma"],
       "epithets": ["Ormuzd", "Bilge Efendi", "Yaratan Tanrı", "Işığın Kaynağı"],
       "childrenIds": ["asha-vahishta", "vohu-manah", "spenta-armaiti", "ameretat", "haurvatat", "kshathra"],
-      "color": "#d4a017"
+      "color": "#d4a017",
+      "attributes": ["Faravahar (Kanatlı Güneş Diski)", "Kutsal Ateş", "Işık Tacı", "Avesta Kitabı"]
     },
     {
       "id": "angra-mainyu",
@@ -24,11 +25,12 @@
       "symbol": "🌑",
       "generation": 0,
       "parentIds": [],
-      "description": "Angra Mainyu (Ahriman), Ahura Mazda'nın ebedi rakibi ve kötülüğün ilkesidir. Dröj (yalan, aldatma) kavramını temsil eder. Hastalık, ölüm ve her türlü kötülüğü dünyaya getirir. Zerdüştlük'te iyilik ve kötülük başlangıçta eşit iki güç olarak var olmuş; insan özgür iradesiyle taraf seçmelidir.",
+      "description": "Angra Mainyu (Ahriman), Ahura Mazda'nın ebedi rakibi ve kötülüğün ilkesidir. Dröj (yalan, aldatma) kavramını temsil eder. Hastalık, ölüm ve her türlü kötülüğü dünyaya getirir.",
       "powers": ["Yıkım", "Hastalık", "Yalan", "Karanlık yaratma"],
       "epithets": ["Ahriman", "Kötü Ruh", "Yıkımın Efendisi"],
       "childrenIds": ["aeshma", "nasu", "druj"],
-      "color": "#1a0a0a"
+      "color": "#1a0a0a",
+      "attributes": ["Karanlık Örtü", "Yılan", "Karanlık Saray", "Zehirli Nefes"]
     },
     {
       "id": "asha-vahishta",
@@ -38,11 +40,12 @@
       "symbol": "⚖️",
       "generation": 1,
       "parentIds": ["ahura-mazda"],
-      "description": "Aşa Vahişta ('En İyi Doğruluk'), Zerdüştlüğün Yedi Kutsalı'ndan (Amesha Spentas) biridir. Kozmik düzeni ve gerçeği temsil eder. Kutsal ateşin koruyucusudur; Zerdüşt ateş tapınaklarında onun varlığı hissedilir. Ahura Mazda'nın en değerli ifadesidir.",
-      "powers": ["Gerçeği korunan", "Adaleti sağlama", "Kutsal ateş"],
+      "description": "Aşa Vahişta ('En İyi Doğruluk'), Zerdüştlüğün Yedi Kutsalı'ndan (Amesha Spentas) biridir. Kozmik düzeni ve gerçeği temsil eder. Kutsal ateşin koruyucusudur.",
+      "powers": ["Gerçeği koruma", "Adaleti sağlama", "Kutsal ateş"],
       "epithets": ["Arta", "Doğruluğun Prensi"],
       "childrenIds": [],
-      "color": "#d4a017"
+      "color": "#d4a017",
+      "attributes": ["Kutsal Ateş (Atash-Behram)", "Terazı", "Beyaz Giysi", "Ateş Tapınağı"]
     },
     {
       "id": "vohu-manah",
@@ -52,11 +55,12 @@
       "symbol": "💡",
       "generation": 1,
       "parentIds": ["ahura-mazda"],
-      "description": "Vohu Manah ('İyi Düşünce'), Yedi Kutsaldan biridir. Ahura Mazda'nın bilgeliğini ve iyi niyetini temsil eder. Hayvanları korur. Zerdüşt'e ilk vahiy Vohu Manah aracılığıyla gelmiştir. Düşünce, söz ve eylem üçlüsünde 'iyi düşünce' ilk adımdır.",
+      "description": "Vohu Manah ('İyi Düşünce'), Yedi Kutsaldan biridir. Ahura Mazda'nın bilgeliğini ve iyi niyetini temsil eder. Hayvanları korur. Zerdüşt'e ilk vahiy Vohu Manah aracılığıyla gelmiştir.",
       "powers": ["Bilgelik", "İyi düşünce yayma", "Hayvanları koruma"],
       "epithets": ["İyi Akıl", "Bilgeliğin Prensi"],
       "childrenIds": [],
-      "color": "#4a8a8a"
+      "color": "#4a8a8a",
+      "attributes": ["Işık Feneri (Düşünce Simgesi)", "İnek/Sığır (Koruma)", "Papirüs (Bilgelik)", "Altın Renk"]
     },
     {
       "id": "mithra",
@@ -66,11 +70,12 @@
       "symbol": "☀️",
       "generation": 1,
       "parentIds": ["ahura-mazda"],
-      "description": "Mitra (Mithras), eski İran mitolojisinin en önemli tanrılarından biridir. Sözleşmelerin ve yemin'lerin koruyucusudur; antlaşmaları denetler. Güneşle özdeşleştirilir. Zamanla Zerdüştlük'te Yazata (kutsal varlık) olarak devam etti. Roma'da Mithras kültü olarak yayıldı; Hristiyanlık öncesi en güçlü rakip dinlerden biri oldu.",
+      "description": "Mitra (Mithras), eski İran mitolojisinin en önemli tanrılarından biridir. Sözleşmelerin ve yemin'lerin koruyucusudur. Güneşle özdeşleştirilir. Roma'da Mithras kültü olarak yayıldı; Hristiyanlık öncesi en güçlü rakip dinlerden biri oldu.",
       "powers": ["Güneş kontrolü", "Sözleşme koruma", "Savaş gücü", "Adalet"],
       "epithets": ["Sözün Efendisi", "Güneş Tanrısı", "Antlaşmaların Bekçisi"],
       "childrenIds": [],
-      "color": "#cc6600"
+      "color": "#cc6600",
+      "attributes": ["Güneş Arabası (Dört Beyaz At)", "Kılıç (Taurokton - Boğa Öldürme)", "Phrygian Başlık", "Ateş Meşalesi"]
     },
     {
       "id": "anahita",
@@ -80,11 +85,12 @@
       "symbol": "🌊",
       "generation": 1,
       "parentIds": ["ahura-mazda"],
-      "description": "Anahita, İran mitolojisinin en önemli tanrıçasıdır. Suyun, bereketin ve doğumun tanrıçasıdır; aynı zamanda savaşta güç veriri. Ardevi Sura Anahita ('Güçlü, Saf, Lekesiz Ardvi') adıyla Avesta'da anılır. Pers imparatorları ona adaklar sunardı; Persepolis'teki tapınak ona adanmıştır.",
+      "description": "Anahita, İran mitolojisinin en önemli tanrıçasıdır. Suyun, bereketin ve doğumun tanrıçasıdır; aynı zamanda savaşta güç veren bir tanrıçadır. Pers imparatorları ona adaklar sunardı.",
       "powers": ["Su kontrolü", "Bereket", "Doğum koruma", "Savaş gücü"],
       "epithets": ["Ardevi Sura Anahita", "Saf Su", "Zafer Tanrıçası"],
       "childrenIds": [],
-      "color": "#1a6b8a"
+      "color": "#1a6b8a",
+      "attributes": ["Nehir Taçı (Yıldız ve Ay)", "Su Testisi", "Aslan (Araç Hayvan)", "Altın Mücevher", "Nar"]
     },
     {
       "id": "zarathustra",
@@ -94,11 +100,12 @@
       "symbol": "🕯️",
       "generation": 2,
       "parentIds": [],
-      "description": "Zerdüşt (Zarathustra), Zerdüştlüğün kurucusu ve peygamberidir. M.Ö. yaklaşık 1500–1000 yılları arasında yaşadığı tahmin edilir. Ahura Mazda ile görüşerek Gatalar'ı (kutsal şiirler) oluşturdu. İyilik-kötülük düalizmi, cennet-cehennem, kıyamet, Mesih beklentisi gibi kavramlar onun öğretilerinde ilk kez sistematik olarak işlenmiş; bu kavramlar Yahudilik, Hristiyanlık ve İslam'ı etkilemiştir.",
+      "description": "Zerdüşt (Zarathustra), Zerdüştlüğün kurucusu ve peygamberidir. M.Ö. yaklaşık 1500–1000 yılları arasında yaşadığı tahmin edilir. Ahura Mazda ile görüşerek Gatalar'ı (kutsal şiirler) oluşturdu. Öğretileri Yahudilik, Hristiyanlık ve İslam'ı etkilemiştir.",
       "powers": ["Peygamberlik", "Bilgelik", "Öğreti"],
       "epithets": ["Zarathustra", "Altın Işık", "İlk Peygamber"],
       "childrenIds": [],
-      "color": "#d4a855"
+      "color": "#d4a855",
+      "attributes": ["Kutsal Ateş (Beraberinde Taşır)", "Barsom (Kutsal Çalı Demeti)", "Avesta Kitabı", "Beyaz Giysi"]
     },
     {
       "id": "sraosha",
@@ -108,11 +115,12 @@
       "symbol": "🪶",
       "generation": 1,
       "parentIds": ["ahura-mazda"],
-      "description": "Sraosha, İlahi Vahiy'e itaati ve dini disiplini temsil eden Yazata'dır. Dua ve ibadetle özdeşleştirilir. Angra Mainyu'nun yarattığı Aeshma (öfke ve şiddet) ile savaşır. Ölüm sonrasında ruhun hesabının görüldüğü Köprü (Cinvat) töreninde rol oynar.",
+      "description": "Sraosha, İlahi Vahiy'e itaati ve dini disiplini temsil eden Yazata'dır. Dua ve ibadetle özdeşleştirilir. Angra Mainyu'nun yarattığı Aeshma ile savaşır. Ölüm sonrası Cinvat Köprüsü töreninde rol oynar.",
       "powers": ["Dua gücü", "Kötülükten korunma", "Disiplin"],
       "epithets": ["İtaatin Efendisi", "Dinin Bekçisi"],
       "childrenIds": [],
-      "color": "#4a6a8a"
+      "color": "#4a6a8a",
+      "attributes": ["Horoz (Sabah Duasına Çağırır)", "Kılıç", "Altın Kamçı", "Tapınak Davulu"]
     },
     {
       "id": "aeshma",
@@ -126,7 +134,8 @@
       "powers": ["Öfke yaratma", "Şiddet", "Kaos"],
       "epithets": ["Öfke Devi", "Şiddetin Efendisi"],
       "childrenIds": [],
-      "color": "#cc0000"
+      "color": "#cc0000",
+      "attributes": ["Kanlı Silah", "Karanlık Aura", "Ateş (Yıkıcı)", "Dikenli Kırbaç"]
     },
     {
       "id": "fravashi",
@@ -136,11 +145,12 @@
       "symbol": "👼",
       "generation": 2,
       "parentIds": ["ahura-mazda"],
-      "description": "Fravashi, her insanın ve her kutsal varlığın sahip olduğu koruyucu ata ruhudur. İnsanlar doğmadan önce, yaşam boyunca ve ölümden sonra var olurlar. Yılın son on gününde (Farvardigan Festivali) ata ruhları ziyarete gelir; onlara yiyecek ve su bırakılır. Faravahar sembolü Fravashi'yi temsil eder.",
+      "description": "Fravashi, her insanın ve her kutsal varlığın sahip olduğu koruyucu ata ruhudur. İnsanlar doğmadan önce, yaşam boyunca ve ölümden sonra var olurlar. Yılın son on gününde (Farvardigan Festivali) ata ruhları ziyarete gelir.",
       "powers": ["Koruma", "Rehberlik", "Ata bağlantısı"],
       "epithets": ["Koruyucu Ruh", "Ata Fravashi"],
       "childrenIds": [],
-      "color": "#d4a017"
+      "color": "#d4a017",
+      "attributes": ["Faravahar Sembolü (Kanatlar)", "Işık Hâlesi", "Beyaz Giysiler", "Rehber Mum"]
     },
     {
       "id": "simurgh",
@@ -150,11 +160,12 @@
       "symbol": "🦅",
       "generation": 2,
       "parentIds": [],
-      "description": "Simurg (Sîmurgh), İran mitolojisinin efsanevi kuşudur. Tüm dilleri bilir, tüm tarihi görmüştür. Dünya ağacının tepesinde yaşar. Zal adlı kahramanı büyüttü ve ona tüylerini verdi; bu tüyler yakıldığında Simurg yardıma koşardı. Ferişteh (melek) ile benzerlik gösterir. Attar'ın 'Mantıku't-Tayr' eserinde mistik yolculuğun sembolüdür.",
+      "description": "Simurg (Sîmurgh), İran mitolojisinin efsanevi kuşudur. Tüm dilleri bilir, tüm tarihi görmüştür. Dünya ağacının tepesinde yaşar. Attar'ın 'Mantıku't-Tayr' eserinde mistik yolculuğun sembolüdür.",
       "powers": ["Sonsuz bilgelik", "Şifa", "Uçuş", "Koruma"],
       "epithets": ["Anka Kuşu", "Dünyanın Tanığı", "Bilge Kuş"],
       "childrenIds": [],
-      "color": "#cc6600"
+      "color": "#cc6600",
+      "attributes": ["Tüylü Kanatlar (Dev Boyut)", "Dünya Ağacı (Gao Kerena)", "Şifalı Tüy", "Altın ve Yeşim Renk Tüyler"]
     }
   ]
 }

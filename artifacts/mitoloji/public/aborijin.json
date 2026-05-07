@@ -10,11 +10,12 @@
       "symbol": "🌀",
       "generation": 0,
       "parentIds": [],
-      "description": "Rüya Zamanı (Dreaming / Dreamtime), Aborijin inanç sisteminin merkezindeki kavramdır. Geçmiş, şimdi ve geleceği kapsayan ebedi bir boyuttur. Ata varlıklar bu zamanda dünyayı şekillendirdi; izleri (song lines) hâlâ toprakta yaşar. Rüya Zamanı aynı zamanda her bireyin kişisel manevi kimliğidir.",
+      "description": "Rüya Zamanı (Dreaming / Dreamtime), Aborijin inanç sisteminin merkezindeki kavramdır. Geçmiş, şimdi ve geleceği kapsayan ebedi bir boyuttur. Ata varlıklar bu zamanda dünyayı şekillendirdi; izleri (song lines) hâlâ toprakta yaşar.",
       "powers": ["Zaman dışı varlık", "Her şeyi içine alma", "Ruhsal süreklilik"],
       "epithets": ["The Dreaming", "Ebedi An", "Tüm Zamanların Kaynağı"],
       "childrenIds": ["rainbow-serpent", "bunjil", "wandjina", "yhi"],
-      "color": "#4a2a1a"
+      "color": "#4a2a1a",
+      "attributes": ["Song Lines (Şarkı Hatları)", "Toprak Kırmızısı", "Spiral Desen", "Kaya Resmi"]
     },
     {
       "id": "rainbow-serpent",
@@ -24,25 +25,27 @@
       "symbol": "🌈",
       "generation": 1,
       "parentIds": ["the-dreaming"],
-      "description": "Gökkuşağı Yılanı (Rainbow Serpent), Aborijin mitolojisinin en yaygın ve güçlü varlığıdır. Dünyanın dört bir yanındaki Aborijin kabilelerinde bilinir. Nehirleri ve su yollarını şekillendirmiştir. Suyun içinde yaşar ve kuraklık getireceğinden korkulur. Yaratıcı ve yıkıcı güce sahiptir.",
+      "description": "Gökkuşağı Yılanı, Aborijin mitolojisinin en yaygın ve güçlü varlığıdır. Nehirleri ve su yollarını şekillendirmiştir. Suyun içinde yaşar; yaratıcı ve yıkıcı güce sahiptir.",
       "powers": ["Su kontrolü", "Nehir yaratma", "Bereket getirme", "Yağmur yönetimi", "Dönüşüm"],
       "epithets": ["Suyun Ruhu", "Yaratıcı Yılan", "Toprak Şekillendiren"],
       "childrenIds": [],
-      "color": "#1a6b8a"
+      "color": "#1a6b8a",
+      "attributes": ["Gökkuşağı Renkleri", "Dev Yılan Bedeni", "Su Yansıması", "Taş Kanallar (Nehir İzleri)"]
     },
     {
       "id": "bunjil",
       "name": "Bunjil",
-      "title": "Kartalı Ata Yaratıcı",
+      "title": "Kartal Ata Yaratıcı",
       "domain": "Yaratılış, Gökyüzü, İnsanlık, Yasa",
       "symbol": "🦅",
       "generation": 1,
       "parentIds": ["the-dreaming"],
-      "description": "Bunjil, Güneydoğu Avustralya'nın Kulin milletleri için en yüce yaratıcı ata varlığıdır. Kama kartalı formundadır. İnsanları, hayvanları ve bitkileri yarattı; onlara yasaları ve ahlak kurallarını öğretti. Karanlık ve barıtlı bir figür değil, şefkatli bir atadır.",
+      "description": "Bunjil, Güneydoğu Avustralya'nın Kulin milletleri için en yüce yaratıcı ata varlığıdır. Kama kartalı formundadır. İnsanları, hayvanları ve bitkileri yarattı; onlara yasaları öğretti.",
       "powers": ["Yaratım", "Yasa koyma", "Gökyüzü hâkimiyeti"],
       "epithets": ["Kama Kartalı", "Yasa Koyucu", "İnsanlığın Babası"],
       "childrenIds": [],
-      "color": "#8b4a00"
+      "color": "#8b4a00",
+      "attributes": ["Kama Kartalı (Wedge-tailed Eagle)", "Çoban Asası", "Ateş (İnsanlara Öğretti)"]
     },
     {
       "id": "wandjina",
@@ -52,11 +55,12 @@
       "symbol": "🌧️",
       "generation": 1,
       "parentIds": ["the-dreaming"],
-      "description": "Wandjina, Batı Avustralya'nın Kimberley bölgesindeki Aborijin topluluklarının en önemli ata ruhlarıdır. Büyük gözlü, ağızsız, ışınlı kafa tasvirleriyle kaya resimlerinde görülür. Yağmuru ve bereket mevsimini kontrol ederler. Bu kaya resimleri dünyanın en eski süregelen sanat geleneğinden biridir (40.000+ yıl).",
+      "description": "Wandjina, Batı Avustralya'nın Kimberley bölgesindeki ata ruhlarıdır. Büyük gözlü, ağızsız kaya resimlerinde görülür. Yağmuru ve bereket mevsimini kontrol ederler. Bu kaya resimleri 40.000+ yıllık sanat geleneğini temsil eder.",
       "powers": ["Yağmur getirme", "Mevsim kontrolü", "Toprak bağlantısı"],
       "epithets": ["Bulut Ruhları", "Yağmur Getirenler", "Kaya Resmi Koruyucular"],
       "childrenIds": [],
-      "color": "#3a5a8a"
+      "color": "#3a5a8a",
+      "attributes": ["Büyük Gözler", "Ağızsız Yüz", "Başlık Halesi", "Kaya Üzerine Resim"]
     },
     {
       "id": "yhi",
@@ -66,11 +70,12 @@
       "symbol": "☀️",
       "generation": 1,
       "parentIds": ["the-dreaming"],
-      "description": "Yhi, Karraur kabilesinin güneş tanrıçasıdır. Rüya Zamanı'nda uyuyor ve dünya karanlıktı; uyandığında güneş ışığı her yeri aydınlattı. Yeraltına inerek orada yaşayan hayvanları ve bitkileri yukarıya çıkardı. Ardından uyumaya döndü; güneş her gün onun uyanıp yeniden uyumasını temsil eder.",
+      "description": "Yhi, Karraur kabilesinin güneş tanrıçasıdır. Rüya Zamanı'nda uyuyor ve dünya karanlıktı; uyandığında güneş ışığı her yeri aydınlattı. Yeraltına inerek orada yaşayan hayvanları yukarıya çıkardı.",
       "powers": ["Güneş kontrolü", "Işık yaratma", "Yaşam getirme"],
       "epithets": ["Güneş Tanrıçası", "Işık Annesi"],
       "childrenIds": [],
-      "color": "#d4a017"
+      "color": "#d4a017",
+      "attributes": ["Güneş Işınları", "Altın Giysi", "Göz Kapağı (Açılınca Güneş)"]
     },
     {
       "id": "tiddalik",
@@ -80,11 +85,12 @@
       "symbol": "🐸",
       "generation": 2,
       "parentIds": ["rainbow-serpent"],
-      "description": "Tiddalik, tüm suları yutan dev kurbağadır. Bir sabah uyanıp susayan Tiddalik tüm nehirleri, gölleri ve suları içti; dünya kuruyup çatladı. Hayvanlar onu güldürerek suyu geri çıkarmasını sağladı. Bu efsane doğanın dengesini ve açgözlülüğün tehlikesini anlatır.",
+      "description": "Tiddalik, tüm suları yutan dev kurbağadır. Bir sabah uyanıp susayan Tiddalik tüm nehirleri ve gölleri içti; dünya kuruyup çatladı. Hayvanlar onu güldürerek suyu geri çıkarmasını sağladı.",
       "powers": ["Su yutma", "Kuraklık yaratma"],
       "epithets": ["Dev Kurbağa", "Su Yutan"],
       "childrenIds": [],
-      "color": "#3a6a1a"
+      "color": "#3a6a1a",
+      "attributes": ["Dev Karın (Sularla Dolu)", "Yeşil Beden", "Gülme (Serbest Bırakma)"]
     },
     {
       "id": "bunyip",
@@ -94,11 +100,12 @@
       "symbol": "🌊",
       "generation": 2,
       "parentIds": ["rainbow-serpent"],
-      "description": "Bunyip, Avustralya su yollarında yaşadığına inanılan gizemli bir varlıktır. Geceleri bataklıklarda, nehirlerde ve göllerde avlanır. Korkunç sesi uzaktan duyulur. Farklı kabileler farklı biçimlerde tanımlar; bazılarına göre köpek başlı, bazılarına göre deniz atı gibidir.",
+      "description": "Bunyip, Avustralya su yollarında yaşadığına inanılan gizemli bir varlıktır. Geceleri bataklıklarda, nehirlerde ve göllerde avlanır. Korkunç sesi uzaktan duyulur.",
       "powers": ["Avlanma", "Gece saldırısı", "Ses silahı"],
       "epithets": ["Su Canavarı", "Bataklık Ruhu"],
       "childrenIds": [],
-      "color": "#1a1a3a"
+      "color": "#1a1a3a",
+      "attributes": ["Korkunç Ses (Uluma)", "Bataklık Su", "Karanlık Gece", "Gizemli Beden"]
     },
     {
       "id": "mimi",
@@ -108,11 +115,12 @@
       "symbol": "🪨",
       "generation": 2,
       "parentIds": ["the-dreaming"],
-      "description": "Mimi ruhları, Kuzey Avustralya'nın Arnhem Land bölgesinde kayalıklarda yaşayan çok ince uzun varlıklardır. Sert esen rüzgarda kırılabilecekleri için dışarı çıkmazlar. İlk insanlara av yapmayı, pişirmeyi, dans etmeyi ve resim yapmayı öğrettiler. Kaya resimlerini onların çizdiğine inanılır.",
+      "description": "Mimi ruhları, Kuzey Avustralya'nın Arnhem Land bölgesinde kayalıklarda yaşayan çok ince uzun varlıklardır. Sert esen rüzgarda kırılabilirler. İlk insanlara av yapmayı, pişirmeyi ve resim yapmayı öğrettiler.",
       "powers": ["Öğretme", "Dans", "Kaya resmi", "Rüzgar hassasiyeti"],
       "epithets": ["Kaya Sanatçıları", "İnce Ruhlar", "Bilgi Aktaranlar"],
       "childrenIds": [],
-      "color": "#8a7a6a"
+      "color": "#8a7a6a",
+      "attributes": ["İnce Uzun Beden", "Kaya Resim Fırçası", "Kırmızı Toprak Boya (Okre)", "Dans Pozisyonu"]
     }
   ]
 }

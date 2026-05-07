@@ -14,7 +14,8 @@
       "powers": ["Sonsuz su", "İlksel güç", "Yaratım"],
       "epithets": ["İlksel Su", "Kaosun Derinliği", "Sonsuz Okyanus"],
       "childrenIds": ["atum", "ra"],
-      "color": "#003366"
+      "color": "#003366",
+      "attributes": ["Sonsuz Su", "Mavi Dalgalar", "Nilüfer Çiçeği"]
     },
     {
       "id": "atum",
@@ -28,7 +29,8 @@
       "powers": ["Yaratıcılık", "Güneş gücü", "Evren düzenleyici"],
       "epithets": ["Tamamlanmış Olan", "Kendini Yaratan", "Büyük O"],
       "childrenIds": ["shu", "tefnut"],
-      "color": "#8b6914"
+      "color": "#8b6914",
+      "attributes": ["Çift Taç (Kırmızı ve Beyaz)", "Asa", "İlksel Tepe (Benben Taşı)", "Güneş Diski"]
     },
     {
       "id": "ra",
@@ -42,7 +44,8 @@
       "powers": ["Güneş kontrolü", "Işık yaratma", "Hayat verme", "Apophis'i yenme"],
       "epithets": ["Güneş Tanrısı", "Bütün Tanrıların Efendisi", "Amon-Ra"],
       "childrenIds": ["shu", "tefnut", "hathor", "maat", "bastet"],
-      "color": "#d4a017"
+      "color": "#d4a017",
+      "attributes": ["Güneş Diski (Başta)", "Şahin Başı", "Ankh (Hayat İşareti)", "Güneş Teknesi (Barque of Ra)", "Asa"]
     },
     {
       "id": "shu",
@@ -56,7 +59,8 @@
       "powers": ["Hava kontrolü", "Gökyüzü yönetimi", "Atmosfer"],
       "epithets": ["Hava Tanrısı", "Gökleri Ayıran"],
       "childrenIds": ["geb", "nut"],
-      "color": "#87ceeb"
+      "color": "#87ceeb",
+      "attributes": ["Devekuşu Tüyü (Başta)", "Asa", "Kolu Kaldırma (Gök ile Yer Arasında)"]
     },
     {
       "id": "tefnut",
@@ -70,7 +74,8 @@
       "powers": ["Nem kontrolü", "Yağmur", "Uzay"],
       "epithets": ["Nem Tanrıçası", "Aslan Başlı"],
       "childrenIds": ["geb", "nut"],
-      "color": "#4a90d9"
+      "color": "#4a90d9",
+      "attributes": ["Aslan Başı", "Güneş Diski (Başta)", "Kobra Yılanı (Uraeus)", "Asa"]
     },
     {
       "id": "geb",
@@ -84,7 +89,8 @@
       "powers": ["Toprak kontrolü", "Deprem yaratma", "Bitki büyütme"],
       "epithets": ["Yer Tanrısı", "Kaz Tanrısı", "Yerin Babası"],
       "childrenIds": ["osiris", "isis", "set", "nephthys"],
-      "color": "#4a7a1a"
+      "color": "#4a7a1a",
+      "attributes": ["Kaz (Kutsal Hayvan)", "Yeşil Ten (Bitki Simgesi)", "Toprak", "Tahıl Başağı"]
     },
     {
       "id": "nut",
@@ -98,7 +104,8 @@
       "powers": ["Gökyüzü kontrolü", "Yıldız yönetimi", "Güneşi yutup doğurma"],
       "epithets": ["Sonsuz Gökyüzü", "Yıldızların Annesi", "Örtüyü Tutan"],
       "childrenIds": ["osiris", "isis", "set", "nephthys"],
-      "color": "#1a1a5a"
+      "color": "#1a1a5a",
+      "attributes": ["Yıldızlı Beden", "Su Testisi (Başta)", "Mavi Renk", "Kanatlar"]
     },
     {
       "id": "osiris",
@@ -112,7 +119,8 @@
       "powers": ["Dirilme", "Ölüleri yargılama", "Bereket", "Tarım"],
       "epithets": ["Ölülerin Efendisi", "Diriliş Tanrısı", "Büyük Tanrı"],
       "childrenIds": ["horus", "anubis"],
-      "color": "#1a5a1a"
+      "color": "#1a5a1a",
+      "attributes": ["Crook ve Flail (Çoban Kancası ve Bıçak)", "Atef Tacı (Çift Tüy)", "Yeşil Ten", "Mumya Bezi", "Tahıl Başağı"]
     },
     {
       "id": "isis",
@@ -126,7 +134,8 @@
       "powers": ["Güçlü büyü", "İyileştirme", "Dirilme", "Rüzgar kontrolü", "Kehanet"],
       "epithets": ["Büyü Kraliçesi", "On Bin İsmin Tanrıçası", "Hayatın Annesi"],
       "childrenIds": ["horus"],
-      "color": "#9b59b6"
+      "color": "#9b59b6",
+      "attributes": ["Taht Tacı (Hiyeroglifte Tahta Benzer)", "Kanatlar", "Ankh (Hayat İşareti)", "Sistrum (Çıngıraklı Müzik Aleti)", "Nilüfer"]
     },
     {
       "id": "set",
@@ -140,7 +149,8 @@
       "powers": ["Fırtına kontrolü", "Çöl gücü", "Kaos yaratma", "Apophis'e karşı savaş"],
       "epithets": ["Kaos Tanrısı", "Çölün Efendisi", "Kırmızı Tanrı"],
       "childrenIds": ["anubis"],
-      "color": "#8b0000"
+      "color": "#8b0000",
+      "attributes": ["Was Asası (Güç Sembolü)", "Set Hayvanı Başı (Gizemli Hayvan)", "Kırmızı Renk", "Demir (Kemikleri Demirdendir)"]
     },
     {
       "id": "nephthys",
@@ -154,7 +164,8 @@
       "powers": ["Koruma", "Yas tutma", "Ölüleri koruma", "Gece sihri"],
       "epithets": ["Yas Tutanların Tanrıçası", "Evin Hanımı", "Karanlık Tanrıça"],
       "childrenIds": ["anubis"],
-      "color": "#2a2a4a"
+      "color": "#2a2a4a",
+      "attributes": ["Ev ve Sepet Tacı (Hiyeroglifte)", "Kanatlar", "Ankh", "Karanlık Örtü"]
     },
     {
       "id": "horus",
@@ -168,7 +179,8 @@
       "powers": ["Gökyüzü hâkimiyeti", "Savaş gücü", "Krallık otoritesi", "Güneş ve ay kontrolü"],
       "epithets": ["Uzak Olan", "Büyük Şahin", "Ufkun Efendisi"],
       "childrenIds": [],
-      "color": "#4a7aaa"
+      "color": "#4a7aaa",
+      "attributes": ["Wadjet Gözü (Horus'un Gözü)", "Şahin Başı", "Çift Taç (Pschent)", "Crook ve Flail", "Ankh"]
     },
     {
       "id": "anubis",
@@ -182,7 +194,8 @@
       "powers": ["Ölüleri rehberleme", "Mumyalama", "Kalp tartma", "Ölüm sihri"],
       "epithets": ["Ölülerin Efendisi", "Çakal Tanrı", "Cenaze Töreni Ustası"],
       "childrenIds": [],
-      "color": "#1a0a0a"
+      "color": "#1a0a0a",
+      "attributes": ["Çakal Başı", "Was Asası", "Terazı (Kalp Tartma)", "Maat Tüyü", "Mumyalama Bezleri", "Altın Maske"]
     },
     {
       "id": "thoth",
@@ -196,7 +209,8 @@
       "powers": ["Bilgelik", "Yazı", "Büyü", "Ay kontrolü", "Zaman yönetimi"],
       "epithets": ["Tanrıların Yazıcısı", "Büyünün Efendisi", "Ölçümün Tanrısı"],
       "childrenIds": [],
-      "color": "#b8860b"
+      "color": "#b8860b",
+      "attributes": ["İbis Başı (ya da Maymun)", "Yazı Paleti ve Kamış", "Ay Tacı", "Papirüs Tomarı", "Caduceus"]
     },
     {
       "id": "hathor",
@@ -210,7 +224,8 @@
       "powers": ["Güzellik", "Aşk", "Müzik", "Sevinç", "Doğum yönetimi"],
       "epithets": ["Güzelliğin Tanrıçası", "Altın Tanrıça", "Sevinç Tanrıçası"],
       "childrenIds": [],
-      "color": "#d4a855"
+      "color": "#d4a855",
+      "attributes": ["İnek Başı (ya da Boynuz ve Güneş Diski)", "Sistrum (Müzik Aleti)", "Menat Kolyesi", "Ayna", "Nilüfer"]
     },
     {
       "id": "bastet",
@@ -224,7 +239,8 @@
       "powers": ["Koruma", "Şifa", "Bereket", "Kedilerle iletişim"],
       "epithets": ["Kedi Tanrıça", "Evin Koruyucusu", "Güneşin Gözü"],
       "childrenIds": [],
-      "color": "#d4870b"
+      "color": "#d4870b",
+      "attributes": ["Kedi Başı", "Sistrum", "Aegis (Küçük Kalkan)", "Sepet", "Kedi Heykelciği"]
     },
     {
       "id": "sekhmet",
@@ -238,7 +254,8 @@
       "powers": ["Savaş gücü", "Güneş alevi", "Hastalık verme ve iyileştirme", "Yıkım"],
       "epithets": ["Güçlü Tanrıça", "Ra'nın Gözü", "Kırmızı Tanrıça"],
       "childrenIds": [],
-      "color": "#8b0000"
+      "color": "#8b0000",
+      "attributes": ["Aslan Başı", "Güneş Diski (Başta)", "Was Asası", "Ankh", "Kırmızı Elbise"]
     },
     {
       "id": "maat",
@@ -252,7 +269,8 @@
       "powers": ["Adaleti sağlama", "Denge koruma", "Kozmik düzeni yönetme"],
       "epithets": ["Gerçeğin Tanrıçası", "Denge Tanrıçası", "Tüy Taşıyan"],
       "childrenIds": [],
-      "color": "#d4a017"
+      "color": "#d4a017",
+      "attributes": ["Devekuşu Tüyü (Başta)", "Terazı", "Ankh", "Asa", "Beyaz Giysiler"]
     }
   ]
 }
